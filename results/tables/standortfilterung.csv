@@ -1,0 +1,4 @@
+Verkehrsart,Messstellen_vorher,Messstellen_nachher,Beobachtungen_vorher,Beobachtungen_nachher,Ausgeschlossene_Messstellen,Ausgeschlossene_Beobachtungen,Verbleibende_Beobachtungen_Prozent
+Velo,25,17,187595,147484,8,40111,78.62
+Fussgänger,3,2,19476,17465,1,2011,89.67
+MIV,215,183,1725817,1598745,32,127072,92.64
