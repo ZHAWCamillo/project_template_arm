@@ -9,7 +9,7 @@ Wird laufend ergänzt. Leere Felder = noch nicht umgesetzt.
 |---|---|---|---|---|---|
 | 1 | Datenbeschaffung per Web-API (und/oder Web Scraping) | 01 | | | |
 | 2 | Datenaufbereitung (fehlende Werte, Duplikate, neue Variablen, Anreicherung) | 02 | | | |
-| 3 | Speicherung in einer Datenbank | 02 | | | |
+| 3 | Speicherung in einer Datenbank | 02 | Abschnitte 2–6 (Verbindung, CREATE TABLE, to_sql, 4 SQL-Abfragen mit JOIN, Weiterarbeit) | db/schema.sql, scripts/lade_sqlite.py, db/verkehr_wetter.db | SW08 (SQLite-Beispiel) |
 | 4 | Nicht-grafische und grafische EDA | 03 | | | |
 | 5 | Multiple lineare Regression / Regression Tree / Random Forest | 05 | | | |
 | 6 | Modellevaluation mit Gütemassen (R², RMSE, MAE) | 05 | | | |
@@ -34,4 +34,8 @@ Laufend ergänzen, sobald sie in der Analyse sichtbar werden.
 - Fussverkehr wird nur an wenigen Zählstellen erfasst (Juni 2024: 3 von 26) → Aussagen zum Fussverkehr unsicher.
 - Messausfälle erscheinen als fehlende Zeilen (nicht als NaN), z. B. Zählstelle 2986 im Juni 2024 an 11 von 30 Tagen
   ohne Daten; Ausschluss unvollständiger Zählstellen reduziert die Stichprobe.
+- Die Fusszählstellen wechseln stark zwischen den Jahren (vollständige Zählstellen-Tage 2023/2024/2025:
+  1'720 / 1'056 / 812) → Jahresvergleiche nur mit festem Set von Zählstellen.
+- MIV nur an 8 ausgewählten Zählstellen (MIV-Jahresdateien ~450 MB); von der Stadt imputierte Stunden (520) werden
+  nicht als Messwerte verwendet.
 - Zeitbezug von `DATUM` (Lokalzeit oder UTC) in den Metadaten nicht angegeben – noch offen.
