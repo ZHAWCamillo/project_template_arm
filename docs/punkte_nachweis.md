@@ -7,7 +7,7 @@ Wird laufend ergänzt. Leere Felder = noch nicht umgesetzt.
 
 | Nr. | Kriterium | Notebook | Zelle | Grafik / Datei | Bezug Unterricht (SW) |
 |---|---|---|---|---|---|
-| 1 | Datenbeschaffung per Web-API (und/oder Web Scraping) | 01 | | | |
+| 1 | Datenbeschaffung per Web-API (und/oder Web Scraping) | 01 | Abschnitte 4–10 (CKAN `package_show`, `datastore_search`, `datastore_search_sql`; Direct Download der Jahres-CSVs; Open-Meteo-API) | data/share/fuss_velo_2023–2025, miv_2023–2025_auswahl, wetter_2023-2025.json | SW07 (Web-API: REST, Request/Response, JSON; Direct Download) |
 | 2 | Datenaufbereitung (fehlende Werte, Duplikate, neue Variablen, Anreicherung) | 02 | | | |
 | 3 | Speicherung in einer Datenbank | 02 | Abschnitte 2–6 (Verbindung, CREATE TABLE, to_sql, 4 SQL-Abfragen mit JOIN, Weiterarbeit) | db/schema.sql, scripts/lade_sqlite.py, db/verkehr_wetter.db | SW08 (SQLite-Beispiel) |
 | 4 | Nicht-grafische und grafische EDA | 03 | | | |
@@ -31,9 +31,10 @@ Wird laufend ergänzt. Leere Felder = noch nicht umgesetzt.
 Laufend ergänzen, sobald sie in der Analyse sichtbar werden.
 
 - Open-Meteo liefert modellbasierte Werte (Reanalyse) für einen einzigen Punkt; er steht für die ganze Stadt.
-- Fussverkehr wird nur an wenigen Zählstellen erfasst (Juni 2024: 3 von 26) → Aussagen zum Fussverkehr unsicher.
-- Messausfälle erscheinen als fehlende Zeilen (nicht als NaN), z. B. Zählstelle 2986 im Juni 2024 an 11 von 30 Tagen
-  ohne Daten; Ausschluss unvollständiger Zählstellen reduziert die Stichprobe.
+- Fussverkehr wird nur an wenigen Zählstellen erfasst (Zählstellen mit Fussdaten 2023/2024/2025: 15 / 3 / 3 von
+  46 / 27 / 28) → Aussagen zum Fussverkehr unsicher.
+- Messausfälle erscheinen als fehlende Zeilen (nicht als NaN): Zählstellen mit weniger als 90 % der Viertelstunden
+  eines Jahres 2023/2024/2025: 25 / 3 / 9; Ausschluss unvollständiger Zählstellen reduziert die Stichprobe.
 - Die Fusszählstellen wechseln stark zwischen den Jahren (vollständige Zählstellen-Tage 2023/2024/2025:
   1'720 / 1'056 / 812) → Jahresvergleiche nur mit festem Set von Zählstellen.
 - MIV nur an 8 ausgewählten Zählstellen (MIV-Jahresdateien ~450 MB); von der Stadt imputierte Stunden (520) werden

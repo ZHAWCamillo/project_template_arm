@@ -27,7 +27,7 @@ Die Notebooks bauen aufeinander auf und werden in dieser Reihenfolge von oben na
 
 | Nr. | Notebook | Inhalt | Prozessmodell (SW07) |
 |---|---|---|---|
-| 1 | [notebooks/01_datenbeschaffung.ipynb](notebooks/01_datenbeschaffung.ipynb) | Web-APIs (CKAN, Open-Meteo), Download nach `data/raw/` | 1–3 |
+| 1 | [notebooks/01_datenbeschaffung.ipynb](notebooks/01_datenbeschaffung.ipynb) | Web-APIs (CKAN, Open-Meteo), Download 2023–2025 nach `data/share/` | 1–3 |
 | 2 | [notebooks/02_aufbereitung_und_datenbank.ipynb](notebooks/02_aufbereitung_und_datenbank.ipynb) | Bereinigung, neue Variablen, Datenbank, SQL-Queries | 4 |
 | 3 | [notebooks/03_eda_und_karte.ipynb](notebooks/03_eda_und_karte.ipynb) | EDA nach vier Quadranten, Karten | 5 |
 | 4 | [notebooks/04_statistische_tests.ipynb](notebooks/04_statistische_tests.ipynb) | t-Tests, ANOVA, Chi-Quadrat, Korrelation | 6–7 |
@@ -43,9 +43,12 @@ Die Notebooks bauen aufeinander auf und werden in dieser Reihenfolge von oben na
 ├── .env.example                # DATABASE_URL=sqlite:///db/verkehr_wetter.db
 ├── .gitignore
 ├── data/
-│   ├── raw/                    # Original-Downloads (nicht im Git)
+│   ├── share/                  # Daten 2023–2025 aus Notebook 01 (im Git, Cache der Downloads)
+│   ├── raw/                    # lokale Zwischenablage (nicht im Git)
 │   └── processed/              # bereinigte Daten (Parquet/CSV)
-├── db/                         # SQLite-Datei
+├── db/                         # schema.sql und SQLite-Datei (Datei nicht im Git)
+├── scripts/
+│   └── lade_sqlite.py          # baut db/verkehr_wetter.db aus data/share
 ├── src/
 │   ├── api.py                  # CKAN- und Open-Meteo-Abfragen
 │   ├── db.py                   # Engine aus DATABASE_URL, Schema, Lesen/Schreiben
@@ -95,5 +98,6 @@ Für PostgreSQL wird nur diese Zeile geändert.
 
 ## Rohdaten
 
-`data/raw/` ist nicht im Git. Die Rohdaten werden mit Notebook 01 per API neu geladen (bereits vorhandene Dateien
-werden nicht erneut heruntergeladen).
+Notebook 01 lädt die Daten 2023–2025 per API nach `data/share/`. Die Dateien sind im Git; eine vorhandene Datei wird
+nicht erneut heruntergeladen. Fehlt eine Datei, holt Notebook 01 sie neu (Fuss/Velo rund 40 MB pro Jahr, MIV wird
+beim Lesen aus der 440–505 MB grossen Jahresdatei auf acht Zählstellen gefiltert).
