@@ -1,0 +1,25 @@
+test,frage,verkehrsmittel,statistik,p_wert,n,signifikant
+Pearson-Korrelation,temp_mittel und Index,Auto,0.198,< 0.0001,498,ja
+Pearson-Korrelation,temp_mittel und Index,Fuss,0.453,< 0.0001,501,ja
+Pearson-Korrelation,temp_mittel und Index,Velo,0.734,< 0.0001,503,ja
+Pearson-Korrelation,regen_std und Index,Auto,-0.045,0.3167,498,nein
+Pearson-Korrelation,regen_std und Index,Fuss,-0.388,< 0.0001,501,ja
+Pearson-Korrelation,regen_std und Index,Velo,-0.478,< 0.0001,503,ja
+Pearson-Korrelation,sonne_wm2 und Index,Auto,0.221,< 0.0001,498,ja
+Pearson-Korrelation,sonne_wm2 und Index,Fuss,0.569,< 0.0001,501,ja
+Pearson-Korrelation,sonne_wm2 und Index,Velo,0.794,< 0.0001,503,ja
+Pearson-Korrelation,wind_ms und Index,Auto,-0.059,0.1884,498,nein
+Pearson-Korrelation,wind_ms und Index,Fuss,-0.155,0.0005,501,ja
+Pearson-Korrelation,wind_ms und Index,Velo,-0.217,< 0.0001,503,ja
+t-Test (Welch),Regentag gegenüber trockenem Tag,Auto,-1.415,0.1578,498,nein
+t-Test (Welch),Regentag gegenüber trockenem Tag,Fuss,-8.467,< 0.0001,501,ja
+t-Test (Welch),Regentag gegenüber trockenem Tag,Velo,-11.058,< 0.0001,503,ja
+ANOVA,Index nach Regenkategorie,Auto,2.015,0.1344,498,nein
+ANOVA,Index nach Regenkategorie,Fuss,39.457,< 0.0001,501,ja
+ANOVA,Index nach Regenkategorie,Velo,68.635,< 0.0001,503,ja
+ANOVA,Index nach Tagestyp,Auto,434.759,< 0.0001,722,ja
+ANOVA,Index nach Tagestyp,Fuss,63.782,< 0.0001,726,ja
+ANOVA,Index nach Tagestyp,Velo,166.501,< 0.0001,729,ja
+Chi²-Test,Regentag und Tag über normal,Auto,0.672,0.4125,498,nein
+Chi²-Test,Regentag und Tag über normal,Fuss,28.676,< 0.0001,501,ja
+Chi²-Test,Regentag und Tag über normal,Velo,74.836,< 0.0001,503,ja

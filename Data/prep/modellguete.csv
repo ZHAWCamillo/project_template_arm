@@ -1,0 +1,7 @@
+verkehrsmittel,modell,R2_train,R2_adj_train,R2_test,R2_kreuzvalidierung,RMSE_train,RMSE_test,MAE_train,MAE_test,R2_differenz
+Auto,Lineare Regression,0.719,0.715,0.691,,8.237,8.167,6.519,6.61,0.027
+Auto,Random Forest,0.862,,0.653,0.711,5.763,8.659,4.467,6.81,0.209
+Fuss,Lineare Regression,0.45,0.443,0.418,,35.176,36.309,25.624,26.73,0.032
+Fuss,Random Forest,0.704,,0.543,0.419,25.799,32.165,17.611,24.46,0.161
+Velo,Lineare Regression,0.871,0.869,0.886,,14.684,13.951,11.604,11.055,-0.015
+Velo,Random Forest,0.924,,0.888,0.83,11.3,13.843,8.801,10.593,0.035

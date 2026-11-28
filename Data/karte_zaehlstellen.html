@@ -1,0 +1,3278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d4141b54b0e1f40eb89a38f244f20d7b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d4141b54b0e1f40eb89a38f244f20d7b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d4141b54b0e1f40eb89a38f244f20d7b = L.map(
+                "map_d4141b54b0e1f40eb89a38f244f20d7b",
+                {
+                    center: [47.376, 8.54],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bfd44dc7a03ba7e3d5bef76b66381e40 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bfd44dc7a03ba7e3d5bef76b66381e40.addTo(map_d4141b54b0e1f40eb89a38f244f20d7b);
+        
+    
+            var feature_group_7aad6b7e83b9132c848461e7635c1e29 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3a60113ea30a066712d96ff8a623dc99 = L.circleMarker(
+                [47.341058530420376, 8.537068036893146],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.47587740249366, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_32460a094755beaf16ccaa702d8ae194 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03a16905cf038f5f77e41aa1165f7954 = $(`<div id="html_03a16905cf038f5f77e41aa1165f7954" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z001</b><br>Ø pro Tag: 14,737<br>Messtage: 664<br>Regeneffekt: -4.4 %</div>`)[0];
+                popup_32460a094755beaf16ccaa702d8ae194.setContent(html_03a16905cf038f5f77e41aa1165f7954);
+            
+        
+
+        circle_marker_3a60113ea30a066712d96ff8a623dc99.bindPopup(popup_32460a094755beaf16ccaa702d8ae194)
+        ;
+
+        
+    
+    
+            var circle_marker_34123ef27cc38dc4a79c2e206e58c514 = L.circleMarker(
+                [47.33416670595236, 8.529921464289464],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.1301003124310345, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d0061a7115dc6ce6f40abc5045b2c5a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_831de0b88bbfb54c8b8b9323d8c3703c = $(`<div id="html_831de0b88bbfb54c8b8b9323d8c3703c" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z002</b><br>Ø pro Tag: 11,951<br>Messtage: 709<br>Regeneffekt: -0.7 %</div>`)[0];
+                popup_d0061a7115dc6ce6f40abc5045b2c5a1.setContent(html_831de0b88bbfb54c8b8b9323d8c3703c);
+            
+        
+
+        circle_marker_34123ef27cc38dc4a79c2e206e58c514.bindPopup(popup_d0061a7115dc6ce6f40abc5045b2c5a1)
+        ;
+
+        
+    
+    
+            var circle_marker_518b0efbeb88896df05719a700c1d6ac = L.circleMarker(
+                [47.33254743168517, 8.517891174463774],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.878547601349249, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_776712b7a42d24358efa5379eac384a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9d277e0466127b37c5cd97693a14c24 = $(`<div id="html_d9d277e0466127b37c5cd97693a14c24" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z003</b><br>Ø pro Tag: 10,107<br>Messtage: 355<br>Regeneffekt: -0.0 %</div>`)[0];
+                popup_776712b7a42d24358efa5379eac384a0.setContent(html_d9d277e0466127b37c5cd97693a14c24);
+            
+        
+
+        circle_marker_518b0efbeb88896df05719a700c1d6ac.bindPopup(popup_776712b7a42d24358efa5379eac384a0)
+        ;
+
+        
+    
+    
+            var circle_marker_c13113db999df2687d073c032cc7b454 = L.circleMarker(
+                [47.36779007207363, 8.494623260545984],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.937957631010258, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_7f76d11afd586af874de8b68df577104 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4bba27fa5aa13c1e59c81791b3772afd = $(`<div id="html_4bba27fa5aa13c1e59c81791b3772afd" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z004</b><br>Ø pro Tag: 10,529<br>Messtage: 359<br>Regeneffekt: -0.0 %</div>`)[0];
+                popup_7f76d11afd586af874de8b68df577104.setContent(html_4bba27fa5aa13c1e59c81791b3772afd);
+            
+        
+
+        circle_marker_c13113db999df2687d073c032cc7b454.bindPopup(popup_7f76d11afd586af874de8b68df577104)
+        ;
+
+        
+    
+    
+            var circle_marker_d3f02071a296b9bf981b4858556a243f = L.circleMarker(
+                [47.374503607417246, 8.482991115336937],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.550678267789228, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_dfebc90863f68d6c0b1102b5084add96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_122fc47b7b3c38eaf1b75c2468facb78 = $(`<div id="html_122fc47b7b3c38eaf1b75c2468facb78" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z005</b><br>Ø pro Tag: 7,936<br>Messtage: 360<br>Regeneffekt: -2.1 %</div>`)[0];
+                popup_dfebc90863f68d6c0b1102b5084add96.setContent(html_122fc47b7b3c38eaf1b75c2468facb78);
+            
+        
+
+        circle_marker_d3f02071a296b9bf981b4858556a243f.bindPopup(popup_dfebc90863f68d6c0b1102b5084add96)
+        ;
+
+        
+    
+    
+            var circle_marker_e08da00747c7454890cb7df01e7b762c = L.circleMarker(
+                [47.39399578587541, 8.472110139179227],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.160923756328302, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_9dc14f1bdac40bcecd7c9abc30f7b728 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a4b83d9d662503d7df3b1241a45747e = $(`<div id="html_6a4b83d9d662503d7df3b1241a45747e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z006</b><br>Ø pro Tag: 12,187<br>Messtage: 361<br>Regeneffekt: +2.0 %</div>`)[0];
+                popup_9dc14f1bdac40bcecd7c9abc30f7b728.setContent(html_6a4b83d9d662503d7df3b1241a45747e);
+            
+        
+
+        circle_marker_e08da00747c7454890cb7df01e7b762c.bindPopup(popup_9dc14f1bdac40bcecd7c9abc30f7b728)
+        ;
+
+        
+    
+    
+            var circle_marker_fdd236156f58f93b1ad7fb4f5735b91a = L.circleMarker(
+                [47.405242396545944, 8.48048368883257],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.875354847751813, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_dd58b7f83a7b717c3c4e433a093a8524 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4daa18939f2bca8d9c558f4826ea3d22 = $(`<div id="html_4daa18939f2bca8d9c558f4826ea3d22" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z008</b><br>Ø pro Tag: 10,085<br>Messtage: 358<br>Regeneffekt: +0.6 %</div>`)[0];
+                popup_dd58b7f83a7b717c3c4e433a093a8524.setContent(html_4daa18939f2bca8d9c558f4826ea3d22);
+            
+        
+
+        circle_marker_fdd236156f58f93b1ad7fb4f5735b91a.bindPopup(popup_dd58b7f83a7b717c3c4e433a093a8524)
+        ;
+
+        
+    
+    
+            var circle_marker_a27f2336fc700eb0079768ed7e324daf = L.circleMarker(
+                [47.415956085479074, 8.483375732622852],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.078282602122705, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_06ae55e6ffc974f6e679ebce76c3b262 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cccb6dee6d50a2e16a54d5242fc763c3 = $(`<div id="html_cccb6dee6d50a2e16a54d5242fc763c3" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z009</b><br>Ø pro Tag: 11,558<br>Messtage: 357<br>Regeneffekt: +1.1 %</div>`)[0];
+                popup_06ae55e6ffc974f6e679ebce76c3b262.setContent(html_cccb6dee6d50a2e16a54d5242fc763c3);
+            
+        
+
+        circle_marker_a27f2336fc700eb0079768ed7e324daf.bindPopup(popup_06ae55e6ffc974f6e679ebce76c3b262)
+        ;
+
+        
+    
+    
+            var circle_marker_bd83a4da02a0641af05443b66622c8c4 = L.circleMarker(
+                [47.41984233052451, 8.504437070667967],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.207845186236595, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_63df789ad7c1490128a54a58ba6edc44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f07001c5934f8372c5221f950ca56a86 = $(`<div id="html_f07001c5934f8372c5221f950ca56a86" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z010</b><br>Ø pro Tag: 21,597<br>Messtage: 297<br>Regeneffekt: +0.7 %</div>`)[0];
+                popup_63df789ad7c1490128a54a58ba6edc44.setContent(html_f07001c5934f8372c5221f950ca56a86);
+            
+        
+
+        circle_marker_bd83a4da02a0641af05443b66622c8c4.bindPopup(popup_63df789ad7c1490128a54a58ba6edc44)
+        ;
+
+        
+    
+    
+            var circle_marker_fbb7f6c2c396f178a510570b2ed8a276 = L.circleMarker(
+                [47.42630738167031, 8.54714058857696],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.677883014375923, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_fc2a9d02cfbc0ea7640d93bf9107e074 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9b0cc607584aeaf90e306b33b1a8824 = $(`<div id="html_b9b0cc607584aeaf90e306b33b1a8824" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z011</b><br>Ø pro Tag: 16,500<br>Messtage: 299<br>Regeneffekt: +0.7 %</div>`)[0];
+                popup_fc2a9d02cfbc0ea7640d93bf9107e074.setContent(html_b9b0cc607584aeaf90e306b33b1a8824);
+            
+        
+
+        circle_marker_fbb7f6c2c396f178a510570b2ed8a276.bindPopup(popup_fc2a9d02cfbc0ea7640d93bf9107e074)
+        ;
+
+        
+    
+    
+            var circle_marker_0b1a86ba02a0422d120d1903e4f11ebb = L.circleMarker(
+                [47.42355706074551, 8.55181292130483],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.41867816273195, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_cd518ea378658785287634339e15f2ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f47d2395d4856242dc2acd3e715e0791 = $(`<div id="html_f47d2395d4856242dc2acd3e715e0791" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z012</b><br>Ø pro Tag: 14,256<br>Messtage: 360<br>Regeneffekt: +1.9 %</div>`)[0];
+                popup_cd518ea378658785287634339e15f2ad.setContent(html_f47d2395d4856242dc2acd3e715e0791);
+            
+        
+
+        circle_marker_0b1a86ba02a0422d120d1903e4f11ebb.bindPopup(popup_cd518ea378658785287634339e15f2ad)
+        ;
+
+        
+    
+    
+            var circle_marker_b0127ad3610429988d29e3957b14c2ae = L.circleMarker(
+                [47.41995709179105, 8.555932173778457],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.227382439980816, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d026d5126327905880229b7139c5e55c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ea0c687b24327001b53d3fe0ff55b6e = $(`<div id="html_1ea0c687b24327001b53d3fe0ff55b6e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z013</b><br>Ø pro Tag: 12,705<br>Messtage: 358<br>Regeneffekt: +3.5 %</div>`)[0];
+                popup_d026d5126327905880229b7139c5e55c.setContent(html_1ea0c687b24327001b53d3fe0ff55b6e);
+            
+        
+
+        circle_marker_b0127ad3610429988d29e3957b14c2ae.bindPopup(popup_d026d5126327905880229b7139c5e55c)
+        ;
+
+        
+    
+    
+            var circle_marker_4db9231859beb7570380dccccf96727d = L.circleMarker(
+                [47.40910873433027, 8.579938633614873],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.625852088977137, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_76d2e41399ca61ecddfb6c3046f5d6de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd9c266a37a1d8d0e619ed073fdcd5df = $(`<div id="html_bd9c266a37a1d8d0e619ed073fdcd5df" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z014</b><br>Ø pro Tag: 8,410<br>Messtage: 359<br>Regeneffekt: +1.7 %</div>`)[0];
+                popup_76d2e41399ca61ecddfb6c3046f5d6de.setContent(html_bd9c266a37a1d8d0e619ed073fdcd5df);
+            
+        
+
+        circle_marker_4db9231859beb7570380dccccf96727d.bindPopup(popup_76d2e41399ca61ecddfb6c3046f5d6de)
+        ;
+
+        
+    
+    
+            var circle_marker_4750ac59b2fc59e67add46dfe57811c2 = L.circleMarker(
+                [47.406415622971934, 8.591563762647846],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.353861026820309, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_2b3e05567c855bc2758cd8ee5c16943a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17b4da91dcebd59c3106fc83decdd6f6 = $(`<div id="html_17b4da91dcebd59c3106fc83decdd6f6" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z015</b><br>Ø pro Tag: 13,720<br>Messtage: 213<br>Regeneffekt: -0.5 %</div>`)[0];
+                popup_2b3e05567c855bc2758cd8ee5c16943a.setContent(html_17b4da91dcebd59c3106fc83decdd6f6);
+            
+        
+
+        circle_marker_4750ac59b2fc59e67add46dfe57811c2.bindPopup(popup_2b3e05567c855bc2758cd8ee5c16943a)
+        ;
+
+        
+    
+    
+            var circle_marker_f52b6d981a54921d2adf2c90a67194dc = L.circleMarker(
+                [47.4056394394543, 8.591337617276631],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.386463854628222, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_ade1a8c3522979efba5952c159daf23e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8caa098995ce863cb36b0ebf0b85301 = $(`<div id="html_c8caa098995ce863cb36b0ebf0b85301" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z016</b><br>Ø pro Tag: 23,470<br>Messtage: 354<br>Regeneffekt: +2.7 %</div>`)[0];
+                popup_ade1a8c3522979efba5952c159daf23e.setContent(html_c8caa098995ce863cb36b0ebf0b85301);
+            
+        
+
+        circle_marker_f52b6d981a54921d2adf2c90a67194dc.bindPopup(popup_ade1a8c3522979efba5952c159daf23e)
+        ;
+
+        
+    
+    
+            var circle_marker_3892bc0fb6dc2e021776157dd0a1c8ba = L.circleMarker(
+                [47.398128663924474, 8.592176513030353],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.356039456987487, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_53997fa1be56849108128de7c26c0c9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e47533d928edc73d25beee84bc67b2c8 = $(`<div id="html_e47533d928edc73d25beee84bc67b2c8" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z017</b><br>Ø pro Tag: 6,771<br>Messtage: 358<br>Regeneffekt: +2.0 %</div>`)[0];
+                popup_53997fa1be56849108128de7c26c0c9f.setContent(html_e47533d928edc73d25beee84bc67b2c8);
+            
+        
+
+        circle_marker_3892bc0fb6dc2e021776157dd0a1c8ba.bindPopup(popup_53997fa1be56849108128de7c26c0c9f)
+        ;
+
+        
+    
+    
+            var circle_marker_b3d9feb0100b03f122c944e07096b1c3 = L.circleMarker(
+                [47.378526111626364, 8.574966121552066],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.203458341951293, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_bc62e430b7e8604f360dd44ffcebcb5d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b35da3b279ce65d2f24a2cffde0be21 = $(`<div id="html_4b35da3b279ce65d2f24a2cffde0be21" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z018</b><br>Ø pro Tag: 12,517<br>Messtage: 357<br>Regeneffekt: -2.5 %</div>`)[0];
+                popup_bc62e430b7e8604f360dd44ffcebcb5d.setContent(html_4b35da3b279ce65d2f24a2cffde0be21);
+            
+        
+
+        circle_marker_b3d9feb0100b03f122c944e07096b1c3.bindPopup(popup_bc62e430b7e8604f360dd44ffcebcb5d)
+        ;
+
+        
+    
+    
+            var circle_marker_0ed6253c80b95d675bce7008f75323f0 = L.circleMarker(
+                [47.36083711637546, 8.598650982179922],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.387924987851138, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_4dbf3e1296b353d44566f81096953795 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5efb38e7d062c659e80a94096c76fbc2 = $(`<div id="html_5efb38e7d062c659e80a94096c76fbc2" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z019</b><br>Ø pro Tag: 6,955<br>Messtage: 351<br>Regeneffekt: +0.6 %</div>`)[0];
+                popup_4dbf3e1296b353d44566f81096953795.setContent(html_5efb38e7d062c659e80a94096c76fbc2);
+            
+        
+
+        circle_marker_0ed6253c80b95d675bce7008f75323f0.bindPopup(popup_4dbf3e1296b353d44566f81096953795)
+        ;
+
+        
+    
+    
+            var circle_marker_0c23dfe56b13baace0e9177913de5e43 = L.circleMarker(
+                [47.353912584747505, 8.575559426804348],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.9281783347150805, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_59ea60cf33568bc9337e3f8fce1cbfb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61519c45b2932a23631fcef8ba89966a = $(`<div id="html_61519c45b2932a23631fcef8ba89966a" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z020</b><br>Ø pro Tag: 18,822<br>Messtage: 356<br>Regeneffekt: +1.7 %</div>`)[0];
+                popup_59ea60cf33568bc9337e3f8fce1cbfb4.setContent(html_61519c45b2932a23631fcef8ba89966a);
+            
+        
+
+        circle_marker_0c23dfe56b13baace0e9177913de5e43.bindPopup(popup_59ea60cf33568bc9337e3f8fce1cbfb4)
+        ;
+
+        
+    
+    
+            var circle_marker_edc0af570e39653b885bc40ffbbebcef = L.circleMarker(
+                [47.34899725993968, 8.561824896918994],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.536736176412955, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d4ab9a70848860cacd46bb0f2c2ec493 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ac82b0b0d9df02e08043b92c96e59d4 = $(`<div id="html_6ac82b0b0d9df02e08043b92c96e59d4" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z021</b><br>Ø pro Tag: 25,105<br>Messtage: 347<br>Regeneffekt: -0.8 %</div>`)[0];
+                popup_d4ab9a70848860cacd46bb0f2c2ec493.setContent(html_6ac82b0b0d9df02e08043b92c96e59d4);
+            
+        
+
+        circle_marker_edc0af570e39653b885bc40ffbbebcef.bindPopup(popup_d4ab9a70848860cacd46bb0f2c2ec493)
+        ;
+
+        
+    
+    
+            var circle_marker_b29208a782f34a031378221fc12fbfe3 = L.circleMarker(
+                [47.347189312159614, 8.519877593903187],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.2744113146472955, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_79028c2a180077d448758e89d50ba9d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5677cee699f70d5639fdbf34c7eada7e = $(`<div id="html_5677cee699f70d5639fdbf34c7eada7e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z022</b><br>Ø pro Tag: 13,078<br>Messtage: 350<br>Regeneffekt: +0.7 %</div>`)[0];
+                popup_79028c2a180077d448758e89d50ba9d7.setContent(html_5677cee699f70d5639fdbf34c7eada7e);
+            
+        
+
+        circle_marker_b29208a782f34a031378221fc12fbfe3.bindPopup(popup_79028c2a180077d448758e89d50ba9d7)
+        ;
+
+        
+    
+    
+            var circle_marker_a88ba243ed32b6f3438e1bddfcf85459 = L.circleMarker(
+                [47.41018255900776, 8.569938996556107],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_974e80acf90e1cb7cccedb5e5114604c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_088827d498904e6dfa76e1bbcc0c8eee = $(`<div id="html_088827d498904e6dfa76e1bbcc0c8eee" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z024</b><br>Ø pro Tag: 78,065<br>Messtage: 148<br>Regeneffekt: +1.4 %</div>`)[0];
+                popup_974e80acf90e1cb7cccedb5e5114604c.setContent(html_088827d498904e6dfa76e1bbcc0c8eee);
+            
+        
+
+        circle_marker_a88ba243ed32b6f3438e1bddfcf85459.bindPopup(popup_974e80acf90e1cb7cccedb5e5114604c)
+        ;
+
+        
+    
+    
+            var circle_marker_f46a569b7e1fa83f30b73543a202717d = L.circleMarker(
+                [47.399283424906784, 8.495214870982633],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.949661383492707, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_9688f311c80d9a598585409f801ff039 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db1a0ac2e6b8c71c2ddfac975e0aaff9 = $(`<div id="html_db1a0ac2e6b8c71c2ddfac975e0aaff9" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z025</b><br>Ø pro Tag: 19,028<br>Messtage: 361<br>Regeneffekt: +1.3 %</div>`)[0];
+                popup_9688f311c80d9a598585409f801ff039.setContent(html_db1a0ac2e6b8c71c2ddfac975e0aaff9);
+            
+        
+
+        circle_marker_f46a569b7e1fa83f30b73543a202717d.bindPopup(popup_9688f311c80d9a598585409f801ff039)
+        ;
+
+        
+    
+    
+            var circle_marker_155ab230c981c4558e8ffd9effde4d53 = L.circleMarker(
+                [47.39219831344234, 8.52359923213398],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.124105150707482, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0c6cb1c6de7c18f53f2728d867ff3509 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7800df33243f4c03b0d600fb98b1859b = $(`<div id="html_7800df33243f4c03b0d600fb98b1859b" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z026</b><br>Ø pro Tag: 45,747<br>Messtage: 363<br>Regeneffekt: +0.5 %</div>`)[0];
+                popup_0c6cb1c6de7c18f53f2728d867ff3509.setContent(html_7800df33243f4c03b0d600fb98b1859b);
+            
+        
+
+        circle_marker_155ab230c981c4558e8ffd9effde4d53.bindPopup(popup_0c6cb1c6de7c18f53f2728d867ff3509)
+        ;
+
+        
+    
+    
+            var circle_marker_2623fe5895ff1dac71366ec2042b39d9 = L.circleMarker(
+                [47.39257525016697, 8.524226701925894],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.053578433440807, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_8a6631ccfe6adcc7b30e58830b9df618 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af81ea8c75e5d412aef45579c85a4604 = $(`<div id="html_af81ea8c75e5d412aef45579c85a4604" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z027</b><br>Ø pro Tag: 11,374<br>Messtage: 361<br>Regeneffekt: -0.8 %</div>`)[0];
+                popup_8a6631ccfe6adcc7b30e58830b9df618.setContent(html_af81ea8c75e5d412aef45579c85a4604);
+            
+        
+
+        circle_marker_2623fe5895ff1dac71366ec2042b39d9.bindPopup(popup_8a6631ccfe6adcc7b30e58830b9df618)
+        ;
+
+        
+    
+    
+            var circle_marker_be6cf668dd3266ff3b983de343c3fcfd = L.circleMarker(
+                [47.386869486307575, 8.534802543670777],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.605647093039385, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_563752095b7c9a96e1c0bc1fa427e5be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fbc5fa563da793b05a616035b5586cf = $(`<div id="html_8fbc5fa563da793b05a616035b5586cf" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z028</b><br>Ø pro Tag: 15,858<br>Messtage: 352<br>Regeneffekt: +0.8 %</div>`)[0];
+                popup_563752095b7c9a96e1c0bc1fa427e5be.setContent(html_8fbc5fa563da793b05a616035b5586cf);
+            
+        
+
+        circle_marker_be6cf668dd3266ff3b983de343c3fcfd.bindPopup(popup_563752095b7c9a96e1c0bc1fa427e5be)
+        ;
+
+        
+    
+    
+            var circle_marker_0bf3d5adbd3d7db529b15fa1e7b33961 = L.circleMarker(
+                [47.37862239482029, 8.542352194469021],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.298848671211571, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_49b280232d67e3be1d3887645fb1fd8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31816e960b08bb68a98d9632027865fc = $(`<div id="html_31816e960b08bb68a98d9632027865fc" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z029</b><br>Ø pro Tag: 22,541<br>Messtage: 178<br>Regeneffekt: -2.4 %</div>`)[0];
+                popup_49b280232d67e3be1d3887645fb1fd8d.setContent(html_31816e960b08bb68a98d9632027865fc);
+            
+        
+
+        circle_marker_0bf3d5adbd3d7db529b15fa1e7b33961.bindPopup(popup_49b280232d67e3be1d3887645fb1fd8d)
+        ;
+
+        
+    
+    
+            var circle_marker_d289f2697aeba4a6074600f5ac5c853a = L.circleMarker(
+                [47.37439504566229, 8.542737391846446],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.856000893646158, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_230ea52d68331982a68c48d21b12a5c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aafb9653ff18b6575a0fa43e13ccc021 = $(`<div id="html_aafb9653ff18b6575a0fa43e13ccc021" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z030</b><br>Ø pro Tag: 9,949<br>Messtage: 352<br>Regeneffekt: +1.0 %</div>`)[0];
+                popup_230ea52d68331982a68c48d21b12a5c1.setContent(html_aafb9653ff18b6575a0fa43e13ccc021);
+            
+        
+
+        circle_marker_d289f2697aeba4a6074600f5ac5c853a.bindPopup(popup_230ea52d68331982a68c48d21b12a5c1)
+        ;
+
+        
+    
+    
+            var circle_marker_e330ed7a1ce69de611565147fccf3f89 = L.circleMarker(
+                [47.366870171838016, 8.542753661453927],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.655686853847019, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_50a5425b475b131707d58dddffc7f2d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7e96c5c130896d21907b4060d100efb = $(`<div id="html_a7e96c5c130896d21907b4060d100efb" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z031</b><br>Ø pro Tag: 39,016<br>Messtage: 348<br>Regeneffekt: -0.6 %</div>`)[0];
+                popup_50a5425b475b131707d58dddffc7f2d8.setContent(html_a7e96c5c130896d21907b4060d100efb);
+            
+        
+
+        circle_marker_e330ed7a1ce69de611565147fccf3f89.bindPopup(popup_50a5425b475b131707d58dddffc7f2d8)
+        ;
+
+        
+    
+    
+            var circle_marker_59c2c07638e4aa337f123e92fb85b18c = L.circleMarker(
+                [47.414256870461294, 8.550536931540313],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.135049968613576, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_460196ec6ad963355f800d26ebbdfa0c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d62d1481125bd3aba3f7d8b7c8bfbfac = $(`<div id="html_d62d1481125bd3aba3f7d8b7c8bfbfac" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z032</b><br>Ø pro Tag: 11,989<br>Messtage: 361<br>Regeneffekt: +2.8 %</div>`)[0];
+                popup_460196ec6ad963355f800d26ebbdfa0c.setContent(html_d62d1481125bd3aba3f7d8b7c8bfbfac);
+            
+        
+
+        circle_marker_59c2c07638e4aa337f123e92fb85b18c.bindPopup(popup_460196ec6ad963355f800d26ebbdfa0c)
+        ;
+
+        
+    
+    
+            var circle_marker_0c2e0c128cd4f744edb343a47fd13e64 = L.circleMarker(
+                [47.38564492330156, 8.537517002329833],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.299805892482635, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0ec4c3c608070a7e65dc79d069b3f1e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d195731f140519de3d10a72a0195ebe = $(`<div id="html_5d195731f140519de3d10a72a0195ebe" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z033</b><br>Ø pro Tag: 34,261<br>Messtage: 349<br>Regeneffekt: +0.3 %</div>`)[0];
+                popup_0ec4c3c608070a7e65dc79d069b3f1e8.setContent(html_5d195731f140519de3d10a72a0195ebe);
+            
+        
+
+        circle_marker_0c2e0c128cd4f744edb343a47fd13e64.bindPopup(popup_0ec4c3c608070a7e65dc79d069b3f1e8)
+        ;
+
+        
+    
+    
+            var circle_marker_86ce08a5575ea56729e86dc8087d3a95 = L.circleMarker(
+                [47.40568042500895, 8.504469733137643],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.784912145911342, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_bc61bc0ed9808f8dfedaec43a73e6025 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38dd83e7815989fac88e6fcfee8ebafb = $(`<div id="html_38dd83e7815989fac88e6fcfee8ebafb" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z034</b><br>Ø pro Tag: 9,460<br>Messtage: 282<br>Regeneffekt: -0.9 %</div>`)[0];
+                popup_bc61bc0ed9808f8dfedaec43a73e6025.setContent(html_38dd83e7815989fac88e6fcfee8ebafb);
+            
+        
+
+        circle_marker_86ce08a5575ea56729e86dc8087d3a95.bindPopup(popup_bc61bc0ed9808f8dfedaec43a73e6025)
+        ;
+
+        
+    
+    
+            var circle_marker_c213bd50c7e4f401057dcc7833429853 = L.circleMarker(
+                [47.372592963384974, 8.505073749403646],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.479267538161418, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_2a0c492a40a79765caccd152c50d5e07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f08c1c951e6d18f93834763be4fc07dc = $(`<div id="html_f08c1c951e6d18f93834763be4fc07dc" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z035</b><br>Ø pro Tag: 7,498<br>Messtage: 360<br>Regeneffekt: +2.3 %</div>`)[0];
+                popup_2a0c492a40a79765caccd152c50d5e07.setContent(html_f08c1c951e6d18f93834763be4fc07dc);
+            
+        
+
+        circle_marker_c213bd50c7e4f401057dcc7833429853.bindPopup(popup_2a0c492a40a79765caccd152c50d5e07)
+        ;
+
+        
+    
+    
+            var circle_marker_bf7988e6a02f4332a5315ce4959f9ade = L.circleMarker(
+                [47.36797428191999, 8.501528061528308],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.549248076143855, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_ee0d70c3f1b479760a374738993f39f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abe085a2bf844ed92a5ad76d80126631 = $(`<div id="html_abe085a2bf844ed92a5ad76d80126631" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z036</b><br>Ø pro Tag: 7,927<br>Messtage: 361<br>Regeneffekt: -0.2 %</div>`)[0];
+                popup_ee0d70c3f1b479760a374738993f39f6.setContent(html_abe085a2bf844ed92a5ad76d80126631);
+            
+        
+
+        circle_marker_bf7988e6a02f4332a5315ce4959f9ade.bindPopup(popup_ee0d70c3f1b479760a374738993f39f6)
+        ;
+
+        
+    
+    
+            var circle_marker_4ad60a68fe140e58dcb5b90db065250d = L.circleMarker(
+                [47.37515910301261, 8.560474245027708],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.880601268989532, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_572b723578e46793255f3a83f001c685 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4c7c6a2ec433b8be36503f118e05c20 = $(`<div id="html_b4c7c6a2ec433b8be36503f118e05c20" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z037</b><br>Ø pro Tag: 10,121<br>Messtage: 354<br>Regeneffekt: +2.3 %</div>`)[0];
+                popup_572b723578e46793255f3a83f001c685.setContent(html_b4c7c6a2ec433b8be36503f118e05c20);
+            
+        
+
+        circle_marker_4ad60a68fe140e58dcb5b90db065250d.bindPopup(popup_572b723578e46793255f3a83f001c685)
+        ;
+
+        
+    
+    
+            var circle_marker_52bee61c050ad13076d9ad956b22ca5e = L.circleMarker(
+                [47.39489304028647, 8.525735057432787],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.158306771043211, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_bb370870996665a44992567e80b99a28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f1696706b268fe22894e0a5b7372673 = $(`<div id="html_3f1696706b268fe22894e0a5b7372673" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z038</b><br>Ø pro Tag: 46,259<br>Messtage: 362<br>Regeneffekt: +1.0 %</div>`)[0];
+                popup_bb370870996665a44992567e80b99a28.setContent(html_3f1696706b268fe22894e0a5b7372673);
+            
+        
+
+        circle_marker_52bee61c050ad13076d9ad956b22ca5e.bindPopup(popup_bb370870996665a44992567e80b99a28)
+        ;
+
+        
+    
+    
+            var circle_marker_bc79fe85972288ca032fca62b9428f81 = L.circleMarker(
+                [47.38318543249689, 8.51511708035729],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.6184861124019125, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_1f397b792b77ac1701a91eafa473394b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e8408cb8e3bf12ceda5513b01c50396 = $(`<div id="html_0e8408cb8e3bf12ceda5513b01c50396" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z039</b><br>Ø pro Tag: 15,971<br>Messtage: 357<br>Regeneffekt: +0.4 %</div>`)[0];
+                popup_1f397b792b77ac1701a91eafa473394b.setContent(html_0e8408cb8e3bf12ceda5513b01c50396);
+            
+        
+
+        circle_marker_bc79fe85972288ca032fca62b9428f81.bindPopup(popup_1f397b792b77ac1701a91eafa473394b)
+        ;
+
+        
+    
+    
+            var circle_marker_8382b319738b92ad95650960afac5586 = L.circleMarker(
+                [47.37382649394905, 8.519518680146433],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.603550891276697, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d444b20350db4d6f006d31f03a41b21b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_848ce4e56a2bba6010e81da24d672f50 = $(`<div id="html_848ce4e56a2bba6010e81da24d672f50" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z040</b><br>Ø pro Tag: 25,850<br>Messtage: 135<br>Regeneffekt: -1.5 %</div>`)[0];
+                popup_d444b20350db4d6f006d31f03a41b21b.setContent(html_848ce4e56a2bba6010e81da24d672f50);
+            
+        
+
+        circle_marker_8382b319738b92ad95650960afac5586.bindPopup(popup_d444b20350db4d6f006d31f03a41b21b)
+        ;
+
+        
+    
+    
+            var circle_marker_08af49584217a85a04550174292bbcb5 = L.circleMarker(
+                [47.37586765062967, 8.535484959459794],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.89922998808623, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_07943d470a51ef2c081dbe1a213a00fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d12d7d5dc509bbbed1b96373f0d8866 = $(`<div id="html_6d12d7d5dc509bbbed1b96373f0d8866" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z041</b><br>Ø pro Tag: 18,545<br>Messtage: 359<br>Regeneffekt: -2.4 %</div>`)[0];
+                popup_07943d470a51ef2c081dbe1a213a00fe.setContent(html_6d12d7d5dc509bbbed1b96373f0d8866);
+            
+        
+
+        circle_marker_08af49584217a85a04550174292bbcb5.bindPopup(popup_07943d470a51ef2c081dbe1a213a00fe)
+        ;
+
+        
+    
+    
+            var circle_marker_288a2a2e8cdd7ae3b13637db4f84cf7d = L.circleMarker(
+                [47.37458501419838, 8.543001794604349],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.994821087358561, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_c4eca2bda4083c1d3df3d9194a070d40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8c4a4531edb7b3ada7ed12dd130ffff = $(`<div id="html_d8c4a4531edb7b3ada7ed12dd130ffff" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z042</b><br>Ø pro Tag: 1,207<br>Messtage: 357<br>Regeneffekt: -10.8 %</div>`)[0];
+                popup_c4eca2bda4083c1d3df3d9194a070d40.setContent(html_d8c4a4531edb7b3ada7ed12dd130ffff);
+            
+        
+
+        circle_marker_288a2a2e8cdd7ae3b13637db4f84cf7d.bindPopup(popup_c4eca2bda4083c1d3df3d9194a070d40)
+        ;
+
+        
+    
+    
+            var circle_marker_6be7edc417c900a84c79ed0bf3782b0d = L.circleMarker(
+                [47.37376281697535, 8.546537898294932],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.998842901263583, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_f3867adcbcdef4b46023d7f0868a1c45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_919892be2aab8495c515ecf1a20dce8d = $(`<div id="html_919892be2aab8495c515ecf1a20dce8d" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z043</b><br>Ø pro Tag: 19,505<br>Messtage: 354<br>Regeneffekt: +0.2 %</div>`)[0];
+                popup_f3867adcbcdef4b46023d7f0868a1c45.setContent(html_919892be2aab8495c515ecf1a20dce8d);
+            
+        
+
+        circle_marker_6be7edc417c900a84c79ed0bf3782b0d.bindPopup(popup_f3867adcbcdef4b46023d7f0868a1c45)
+        ;
+
+        
+    
+    
+            var circle_marker_0174b1eb3764ee14d2bc416bd686fe0f = L.circleMarker(
+                [47.37458264791515, 8.538706082943781],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.082314349818416, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_086cf7f4479b1b0c4fecd67e3c477a4e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7e5ab1708fcfb1a547ca2dcb3fe2cc8 = $(`<div id="html_f7e5ab1708fcfb1a547ca2dcb3fe2cc8" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z044</b><br>Ø pro Tag: 20,328<br>Messtage: 359<br>Regeneffekt: -2.0 %</div>`)[0];
+                popup_086cf7f4479b1b0c4fecd67e3c477a4e.setContent(html_f7e5ab1708fcfb1a547ca2dcb3fe2cc8);
+            
+        
+
+        circle_marker_0174b1eb3764ee14d2bc416bd686fe0f.bindPopup(popup_086cf7f4479b1b0c4fecd67e3c477a4e)
+        ;
+
+        
+    
+    
+            var circle_marker_9e0501f65bc8bfe581d741e42abde07b = L.circleMarker(
+                [47.37063091313492, 8.535346883648968],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.921910040637629, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0ac44e41639610707b9559574fb625b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_feffdde5c7655a4fb182153f1b1a2d2e = $(`<div id="html_feffdde5c7655a4fb182153f1b1a2d2e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z045</b><br>Ø pro Tag: 10,414<br>Messtage: 357<br>Regeneffekt: -1.2 %</div>`)[0];
+                popup_0ac44e41639610707b9559574fb625b1.setContent(html_feffdde5c7655a4fb182153f1b1a2d2e);
+            
+        
+
+        circle_marker_9e0501f65bc8bfe581d741e42abde07b.bindPopup(popup_0ac44e41639610707b9559574fb625b1)
+        ;
+
+        
+    
+    
+            var circle_marker_199ec7647b8ddecba9ecc97973f9141d = L.circleMarker(
+                [47.36673303829129, 8.553433331074576],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.041134917846312, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_4711f87aad660b7c2f9789f4bbbd41e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8719aa15fad79571c31b7e2499e42d2 = $(`<div id="html_f8719aa15fad79571c31b7e2499e42d2" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z046</b><br>Ø pro Tag: 11,281<br>Messtage: 355<br>Regeneffekt: +2.7 %</div>`)[0];
+                popup_4711f87aad660b7c2f9789f4bbbd41e9.setContent(html_f8719aa15fad79571c31b7e2499e42d2);
+            
+        
+
+        circle_marker_199ec7647b8ddecba9ecc97973f9141d.bindPopup(popup_4711f87aad660b7c2f9789f4bbbd41e9)
+        ;
+
+        
+    
+    
+            var circle_marker_ae5d26fae0061cbfd86a8f0ba170918f = L.circleMarker(
+                [47.36915309123306, 8.55596641293434],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.494157410633075, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_69e2c60514466ddc7ba8f70e28548e01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39cb68a2f7a6f7ac9f2b58b73eb14dca = $(`<div id="html_39cb68a2f7a6f7ac9f2b58b73eb14dca" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z047</b><br>Ø pro Tag: 7,588<br>Messtage: 363<br>Regeneffekt: +0.4 %</div>`)[0];
+                popup_69e2c60514466ddc7ba8f70e28548e01.setContent(html_39cb68a2f7a6f7ac9f2b58b73eb14dca);
+            
+        
+
+        circle_marker_ae5d26fae0061cbfd86a8f0ba170918f.bindPopup(popup_69e2c60514466ddc7ba8f70e28548e01)
+        ;
+
+        
+    
+    
+            var circle_marker_087f8a71cd49ec29d8d60865232b3ab0 = L.circleMarker(
+                [47.36796655903056, 8.546355072694055],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.177817747086458, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_3bcad2dd8c8280c522097c95c904bc31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4f05ce7b8aa45ae4f876316bfe01cfd = $(`<div id="html_a4f05ce7b8aa45ae4f876316bfe01cfd" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z048</b><br>Ø pro Tag: 21,290<br>Messtage: 239<br>Regeneffekt: -3.4 %</div>`)[0];
+                popup_3bcad2dd8c8280c522097c95c904bc31.setContent(html_a4f05ce7b8aa45ae4f876316bfe01cfd);
+            
+        
+
+        circle_marker_087f8a71cd49ec29d8d60865232b3ab0.bindPopup(popup_3bcad2dd8c8280c522097c95c904bc31)
+        ;
+
+        
+    
+    
+            var circle_marker_24280457209e1c5c371e853b8000c344 = L.circleMarker(
+                [47.37680808858806, 8.543094337992263],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.94688145883269, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_b939553ce49aa5e63462f658b70f60ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_850e25fe728036298d51a2990262d589 = $(`<div id="html_850e25fe728036298d51a2990262d589" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z049</b><br>Ø pro Tag: 10,593<br>Messtage: 294<br>Regeneffekt: +0.1 %</div>`)[0];
+                popup_b939553ce49aa5e63462f658b70f60ce.setContent(html_850e25fe728036298d51a2990262d589);
+            
+        
+
+        circle_marker_24280457209e1c5c371e853b8000c344.bindPopup(popup_b939553ce49aa5e63462f658b70f60ce)
+        ;
+
+        
+    
+    
+            var circle_marker_e74901b51d9b56f429cab8f8b2225b9e = L.circleMarker(
+                [47.39312910903474, 8.49294202326319],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.243064002998167, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_fffe0142440213d51fa9d7a7cdf60660 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_caea0c2b6bb5731ad51270b02c228811 = $(`<div id="html_caea0c2b6bb5731ad51270b02c228811" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z050</b><br>Ø pro Tag: 21,960<br>Messtage: 143<br>Regeneffekt: +4.4 %</div>`)[0];
+                popup_fffe0142440213d51fa9d7a7cdf60660.setContent(html_caea0c2b6bb5731ad51270b02c228811);
+            
+        
+
+        circle_marker_e74901b51d9b56f429cab8f8b2225b9e.bindPopup(popup_fffe0142440213d51fa9d7a7cdf60660)
+        ;
+
+        
+    
+    
+            var circle_marker_65e6111509ca0745927c946b157b20fd = L.circleMarker(
+                [47.41468070805046, 8.520535013338407],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.4513814957489295, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_fe4da0db74817a72e09f8de178a9d462 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea02897ce324318ae9b64a5f31fa8a24 = $(`<div id="html_ea02897ce324318ae9b64a5f31fa8a24" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z051</b><br>Ø pro Tag: 2,569<br>Messtage: 350<br>Regeneffekt: +0.4 %</div>`)[0];
+                popup_fe4da0db74817a72e09f8de178a9d462.setContent(html_ea02897ce324318ae9b64a5f31fa8a24);
+            
+        
+
+        circle_marker_65e6111509ca0745927c946b157b20fd.bindPopup(popup_fe4da0db74817a72e09f8de178a9d462)
+        ;
+
+        
+    
+    
+            var circle_marker_0d3ad8c6ae0944f14b188d7bc70dcabf = L.circleMarker(
+                [47.398384769254974, 8.537913042755347],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.987415162265943, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_61c35012bef40a14a3dfdd7e6059a014 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd81af5ce3674e99b1c497ebbd316dc2 = $(`<div id="html_fd81af5ce3674e99b1c497ebbd316dc2" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z052</b><br>Ø pro Tag: 30,341<br>Messtage: 55<br>Regeneffekt: -0.3 %</div>`)[0];
+                popup_61c35012bef40a14a3dfdd7e6059a014.setContent(html_fd81af5ce3674e99b1c497ebbd316dc2);
+            
+        
+
+        circle_marker_0d3ad8c6ae0944f14b188d7bc70dcabf.bindPopup(popup_61c35012bef40a14a3dfdd7e6059a014)
+        ;
+
+        
+    
+    
+            var circle_marker_1242bcdf2027749bafefeb5905e1596c = L.circleMarker(
+                [47.427602732546816, 8.546698776319129],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.766560797330778, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_735ce27b98671fa04303e9df36000c78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b49320a6337dffff0d71e2002fa0294 = $(`<div id="html_1b49320a6337dffff0d71e2002fa0294" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z053</b><br>Ø pro Tag: 17,305<br>Messtage: 345<br>Regeneffekt: -0.1 %</div>`)[0];
+                popup_735ce27b98671fa04303e9df36000c78.setContent(html_1b49320a6337dffff0d71e2002fa0294);
+            
+        
+
+        circle_marker_1242bcdf2027749bafefeb5905e1596c.bindPopup(popup_735ce27b98671fa04303e9df36000c78)
+        ;
+
+        
+    
+    
+            var circle_marker_d590f0bcd4fcfdc1c96248c130a397e4 = L.circleMarker(
+                [47.372749099675154, 8.550297654309382],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.931123547911842, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_9b2e01055279b70d315c1f268bf477c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6186e7fed5534a4b9629e1af9f604da3 = $(`<div id="html_6186e7fed5534a4b9629e1af9f604da3" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z054</b><br>Ø pro Tag: 10,480<br>Messtage: 349<br>Regeneffekt: -2.2 %</div>`)[0];
+                popup_9b2e01055279b70d315c1f268bf477c3.setContent(html_6186e7fed5534a4b9629e1af9f604da3);
+            
+        
+
+        circle_marker_d590f0bcd4fcfdc1c96248c130a397e4.bindPopup(popup_9b2e01055279b70d315c1f268bf477c3)
+        ;
+
+        
+    
+    
+            var circle_marker_ef6fda0d1b9b1270ca719043f0637a9e = L.circleMarker(
+                [47.35940553384653, 8.557611106793026],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.314028655470657, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_722cb27b8fded888f65c3356450ee25f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0351b7e40e5202360ab5cb80aa8bfe17 = $(`<div id="html_0351b7e40e5202360ab5cb80aa8bfe17" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z055</b><br>Ø pro Tag: 6,532<br>Messtage: 358<br>Regeneffekt: -1.6 %</div>`)[0];
+                popup_722cb27b8fded888f65c3356450ee25f.setContent(html_0351b7e40e5202360ab5cb80aa8bfe17);
+            
+        
+
+        circle_marker_ef6fda0d1b9b1270ca719043f0637a9e.bindPopup(popup_722cb27b8fded888f65c3356450ee25f)
+        ;
+
+        
+    
+    
+            var circle_marker_9dadeee43e5444e90929854466399c2a = L.circleMarker(
+                [47.35909238127941, 8.558096725619858],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.701727935393462, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_801c695b2a6578802ebcd6be915c950e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b365b248be95ff690f03d5d078c0fcb8 = $(`<div id="html_b365b248be95ff690f03d5d078c0fcb8" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z056</b><br>Ø pro Tag: 3,532<br>Messtage: 264<br>Regeneffekt: +2.3 %</div>`)[0];
+                popup_801c695b2a6578802ebcd6be915c950e.setContent(html_b365b248be95ff690f03d5d078c0fcb8);
+            
+        
+
+        circle_marker_9dadeee43e5444e90929854466399c2a.bindPopup(popup_801c695b2a6578802ebcd6be915c950e)
+        ;
+
+        
+    
+    
+            var circle_marker_3e85857f5ff27c43dfdc2e3b27d36bb5 = L.circleMarker(
+                [47.367051352362544, 8.535046971519535],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.3277575972755145, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_5dfb4dcc9b83f9877a93e8dabfa5d4fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ebce1fc33333b2af6ff97ac8d846bf9 = $(`<div id="html_8ebce1fc33333b2af6ff97ac8d846bf9" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z057</b><br>Ø pro Tag: 6,609<br>Messtage: 358<br>Regeneffekt: +1.6 %</div>`)[0];
+                popup_5dfb4dcc9b83f9877a93e8dabfa5d4fe.setContent(html_8ebce1fc33333b2af6ff97ac8d846bf9);
+            
+        
+
+        circle_marker_3e85857f5ff27c43dfdc2e3b27d36bb5.bindPopup(popup_5dfb4dcc9b83f9877a93e8dabfa5d4fe)
+        ;
+
+        
+    
+    
+            var circle_marker_42305914dae434edda9a370fccff803e = L.circleMarker(
+                [47.3805240824023, 8.542782388658896],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.114761570190312, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0d391bb5e2a166282d1a26e55f300845 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03a19433d44b7e8c63e6a3dba5780de1 = $(`<div id="html_03a19433d44b7e8c63e6a3dba5780de1" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z058</b><br>Ø pro Tag: 11,834<br>Messtage: 354<br>Regeneffekt: -0.6 %</div>`)[0];
+                popup_0d391bb5e2a166282d1a26e55f300845.setContent(html_03a19433d44b7e8c63e6a3dba5780de1);
+            
+        
+
+        circle_marker_42305914dae434edda9a370fccff803e.bindPopup(popup_0d391bb5e2a166282d1a26e55f300845)
+        ;
+
+        
+    
+    
+            var circle_marker_9769cc617dd4bc9369c20a5d4e706f9c = L.circleMarker(
+                [47.381455904064126, 8.540934481495238],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.018844723395816, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_7c2bf433dcee12b620fc2fbab608e06a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f263d3e23206c143bd10c5fbe8d0654f = $(`<div id="html_f263d3e23206c143bd10c5fbe8d0654f" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z059</b><br>Ø pro Tag: 19,701<br>Messtage: 358<br>Regeneffekt: -2.4 %</div>`)[0];
+                popup_7c2bf433dcee12b620fc2fbab608e06a.setContent(html_f263d3e23206c143bd10c5fbe8d0654f);
+            
+        
+
+        circle_marker_9769cc617dd4bc9369c20a5d4e706f9c.bindPopup(popup_7c2bf433dcee12b620fc2fbab608e06a)
+        ;
+
+        
+    
+    
+            var circle_marker_b6532d67aa4e5d3f3c7a878b7d90f8be = L.circleMarker(
+                [47.38957755009627, 8.511737732884527],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.515162746214843, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_32f715daaf1d0d6e69496343ab745e09 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_882df6e65df7e1f050c23edd4a6886df = $(`<div id="html_882df6e65df7e1f050c23edd4a6886df" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z061</b><br>Ø pro Tag: 15,072<br>Messtage: 364<br>Regeneffekt: -0.3 %</div>`)[0];
+                popup_32f715daaf1d0d6e69496343ab745e09.setContent(html_882df6e65df7e1f050c23edd4a6886df);
+            
+        
+
+        circle_marker_b6532d67aa4e5d3f3c7a878b7d90f8be.bindPopup(popup_32f715daaf1d0d6e69496343ab745e09)
+        ;
+
+        
+    
+    
+            var circle_marker_d362681ce9b8be8c0d40a55692d800b3 = L.circleMarker(
+                [47.354342908985835, 8.525969412334403],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.77896522145195, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_af24bf81b757f1fc6c09396b1417c401 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4e938639f8c61bbd24de8b37879056f = $(`<div id="html_e4e938639f8c61bbd24de8b37879056f" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z062</b><br>Ø pro Tag: 3,860<br>Messtage: 360<br>Regeneffekt: -1.1 %</div>`)[0];
+                popup_af24bf81b757f1fc6c09396b1417c401.setContent(html_e4e938639f8c61bbd24de8b37879056f);
+            
+        
+
+        circle_marker_d362681ce9b8be8c0d40a55692d800b3.bindPopup(popup_af24bf81b757f1fc6c09396b1417c401)
+        ;
+
+        
+    
+    
+            var circle_marker_2b1fe6ba15add816a9374f1d4ef1c02e = L.circleMarker(
+                [47.377470294180604, 8.499434950111368],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.747272089360216, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_61033aed0ffd4bdd55f9e7d42a349175 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_221c5146ae03962269d40a21d43021b0 = $(`<div id="html_221c5146ae03962269d40a21d43021b0" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z063</b><br>Ø pro Tag: 9,206<br>Messtage: 356<br>Regeneffekt: +0.7 %</div>`)[0];
+                popup_61033aed0ffd4bdd55f9e7d42a349175.setContent(html_221c5146ae03962269d40a21d43021b0);
+            
+        
+
+        circle_marker_2b1fe6ba15add816a9374f1d4ef1c02e.bindPopup(popup_61033aed0ffd4bdd55f9e7d42a349175)
+        ;
+
+        
+    
+    
+            var circle_marker_3704b3acca4a37b465743e1e9c61e56f = L.circleMarker(
+                [47.37652243167386, 8.499915570538995],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.619764880642535, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_2cfc2a2528b5abd529a2bac75d24e5a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a0332ba3a25137a560aa248dd466bc3 = $(`<div id="html_9a0332ba3a25137a560aa248dd466bc3" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z064</b><br>Ø pro Tag: 8,371<br>Messtage: 358<br>Regeneffekt: +1.9 %</div>`)[0];
+                popup_2cfc2a2528b5abd529a2bac75d24e5a7.setContent(html_9a0332ba3a25137a560aa248dd466bc3);
+            
+        
+
+        circle_marker_3704b3acca4a37b465743e1e9c61e56f.bindPopup(popup_2cfc2a2528b5abd529a2bac75d24e5a7)
+        ;
+
+        
+    
+    
+            var circle_marker_56149e70c7c788c9d67fe2dbed2add3c = L.circleMarker(
+                [47.39170905109493, 8.518897109793633],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.879730209906186, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_df25de3d4b2ed033e2e6e7397b9377f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_461d22272e8635964b152ab1fe78c21a = $(`<div id="html_461d22272e8635964b152ab1fe78c21a" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z065</b><br>Ø pro Tag: 18,360<br>Messtage: 361<br>Regeneffekt: +1.6 %</div>`)[0];
+                popup_df25de3d4b2ed033e2e6e7397b9377f8.setContent(html_461d22272e8635964b152ab1fe78c21a);
+            
+        
+
+        circle_marker_56149e70c7c788c9d67fe2dbed2add3c.bindPopup(popup_df25de3d4b2ed033e2e6e7397b9377f8)
+        ;
+
+        
+    
+    
+            var circle_marker_47c0611548fa662de48caa2a649efcab = L.circleMarker(
+                [47.377702304772555, 8.521976974651158],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.66808108803751, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_a865219b66240b7ff7d65e7020959b5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc4c088a3453faa823e3bbfb66251147 = $(`<div id="html_fc4c088a3453faa823e3bbfb66251147" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z066</b><br>Ø pro Tag: 3,394<br>Messtage: 339<br>Regeneffekt: +0.1 %</div>`)[0];
+                popup_a865219b66240b7ff7d65e7020959b5b.setContent(html_fc4c088a3453faa823e3bbfb66251147);
+            
+        
+
+        circle_marker_47c0611548fa662de48caa2a649efcab.bindPopup(popup_a865219b66240b7ff7d65e7020959b5b)
+        ;
+
+        
+    
+    
+            var circle_marker_7f0b5b047d0a8aed0a6614dc42b5879a = L.circleMarker(
+                [47.36930547708143, 8.527264999763277],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.020117199655763, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_5fed0941e61c266b4c141376fffd81d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e2e85a84efcba75eed2ec4ece911ba8 = $(`<div id="html_7e2e85a84efcba75eed2ec4ece911ba8" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z067</b><br>Ø pro Tag: 19,713<br>Messtage: 359<br>Regeneffekt: -1.7 %</div>`)[0];
+                popup_5fed0941e61c266b4c141376fffd81d6.setContent(html_7e2e85a84efcba75eed2ec4ece911ba8);
+            
+        
+
+        circle_marker_7f0b5b047d0a8aed0a6614dc42b5879a.bindPopup(popup_5fed0941e61c266b4c141376fffd81d6)
+        ;
+
+        
+    
+    
+            var circle_marker_264e8dd6756cb8ff9c27a0d2fbbf01e8 = L.circleMarker(
+                [47.37021578127958, 8.524962883805927],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.737493581377265, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_a5781d5bdc84eddd0b048250f52f1e29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9aef797507eabc2ad5afafd622ef632 = $(`<div id="html_b9aef797507eabc2ad5afafd622ef632" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z068</b><br>Ø pro Tag: 27,376<br>Messtage: 361<br>Regeneffekt: -1.0 %</div>`)[0];
+                popup_a5781d5bdc84eddd0b048250f52f1e29.setContent(html_b9aef797507eabc2ad5afafd622ef632);
+            
+        
+
+        circle_marker_264e8dd6756cb8ff9c27a0d2fbbf01e8.bindPopup(popup_a5781d5bdc84eddd0b048250f52f1e29)
+        ;
+
+        
+    
+    
+            var circle_marker_9d52662ebdc28cc0339bded5be491fa3 = L.circleMarker(
+                [47.37878550851513, 8.519671028153146],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.099203745036661, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_8e3adfa16975afb079cf27844e0af311 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da2b574816e531d235e20588b25a08df = $(`<div id="html_da2b574816e531d235e20588b25a08df" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z069</b><br>Ø pro Tag: 20,496<br>Messtage: 318<br>Regeneffekt: -2.6 %</div>`)[0];
+                popup_8e3adfa16975afb079cf27844e0af311.setContent(html_da2b574816e531d235e20588b25a08df);
+            
+        
+
+        circle_marker_9d52662ebdc28cc0339bded5be491fa3.bindPopup(popup_8e3adfa16975afb079cf27844e0af311)
+        ;
+
+        
+    
+    
+            var circle_marker_04cf4fab573c54b07c1dce8980ff317d = L.circleMarker(
+                [47.38054017249113, 8.519595110234201],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.920543214367875, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_20164bbde2e91628798fb7d350040e7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af099bd098014f0febaf70aa3fa5ac39 = $(`<div id="html_af099bd098014f0febaf70aa3fa5ac39" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z070</b><br>Ø pro Tag: 29,533<br>Messtage: 338<br>Regeneffekt: -1.3 %</div>`)[0];
+                popup_20164bbde2e91628798fb7d350040e7b.setContent(html_af099bd098014f0febaf70aa3fa5ac39);
+            
+        
+
+        circle_marker_04cf4fab573c54b07c1dce8980ff317d.bindPopup(popup_20164bbde2e91628798fb7d350040e7b)
+        ;
+
+        
+    
+    
+            var circle_marker_1ad528c198f04a02616f665d010f9dbd = L.circleMarker(
+                [47.37692221141591, 8.513623307969933],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.890184397695846, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_410996333b1b20a04bea19e45798ab75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_091fe507b0fa14007bd0c1f1c3d3c0aa = $(`<div id="html_091fe507b0fa14007bd0c1f1c3d3c0aa" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z071</b><br>Ø pro Tag: 10,189<br>Messtage: 127<br>Regeneffekt: -0.6 %</div>`)[0];
+                popup_410996333b1b20a04bea19e45798ab75.setContent(html_091fe507b0fa14007bd0c1f1c3d3c0aa);
+            
+        
+
+        circle_marker_1ad528c198f04a02616f665d010f9dbd.bindPopup(popup_410996333b1b20a04bea19e45798ab75)
+        ;
+
+        
+    
+    
+            var circle_marker_417c375b24258bb62bb2f610ab504d0c = L.circleMarker(
+                [47.36897007960429, 8.524901881687528],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.898823406651527, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_60a2bf9ba0affd406e84406036c8af35 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0676640473d2d3068eec6b94eba71e4f = $(`<div id="html_0676640473d2d3068eec6b94eba71e4f" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z072</b><br>Ø pro Tag: 42,443<br>Messtage: 359<br>Regeneffekt: -1.5 %</div>`)[0];
+                popup_60a2bf9ba0affd406e84406036c8af35.setContent(html_0676640473d2d3068eec6b94eba71e4f);
+            
+        
+
+        circle_marker_417c375b24258bb62bb2f610ab504d0c.bindPopup(popup_60a2bf9ba0affd406e84406036c8af35)
+        ;
+
+        
+    
+    
+            var circle_marker_58da0cd64c24a415eeba8cd508ba5b73 = L.circleMarker(
+                [47.37115680332746, 8.530596239868975],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.546687801705723, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_eecf8fd23a1bfe47e31d2ae99651b921 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3ce653e121a1a30e69e4285c12c8e42 = $(`<div id="html_b3ce653e121a1a30e69e4285c12c8e42" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z073</b><br>Ø pro Tag: 7,911<br>Messtage: 240<br>Regeneffekt: +1.2 %</div>`)[0];
+                popup_eecf8fd23a1bfe47e31d2ae99651b921.setContent(html_b3ce653e121a1a30e69e4285c12c8e42);
+            
+        
+
+        circle_marker_58da0cd64c24a415eeba8cd508ba5b73.bindPopup(popup_eecf8fd23a1bfe47e31d2ae99651b921)
+        ;
+
+        
+    
+    
+            var circle_marker_db69b6ead6c5df6bb14bb2fbba4e3882 = L.circleMarker(
+                [47.37145431528711, 8.530506071864162],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.328812724452897, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_3d83f358d67c2a5df8635a25f386b156 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e550f774b668f62b3ae03d3b007c7a3 = $(`<div id="html_7e550f774b668f62b3ae03d3b007c7a3" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z074</b><br>Ø pro Tag: 6,615<br>Messtage: 360<br>Regeneffekt: -1.8 %</div>`)[0];
+                popup_3d83f358d67c2a5df8635a25f386b156.setContent(html_7e550f774b668f62b3ae03d3b007c7a3);
+            
+        
+
+        circle_marker_db69b6ead6c5df6bb14bb2fbba4e3882.bindPopup(popup_3d83f358d67c2a5df8635a25f386b156)
+        ;
+
+        
+    
+    
+            var circle_marker_b08f6d8c5e82e9371942a75ebc7da097 = L.circleMarker(
+                [47.371151137133154, 8.53061519082687],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.729822867592745, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_a0acb5a89a3d8cb2dcf1aba0ad8dfdf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_829adcab5871e7bc7b7d8ad5e5461627 = $(`<div id="html_829adcab5871e7bc7b7d8ad5e5461627" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z075</b><br>Ø pro Tag: 9,090<br>Messtage: 360<br>Regeneffekt: +1.4 %</div>`)[0];
+                popup_a0acb5a89a3d8cb2dcf1aba0ad8dfdf5.setContent(html_829adcab5871e7bc7b7d8ad5e5461627);
+            
+        
+
+        circle_marker_b08f6d8c5e82e9371942a75ebc7da097.bindPopup(popup_a0acb5a89a3d8cb2dcf1aba0ad8dfdf5)
+        ;
+
+        
+    
+    
+            var circle_marker_32c89f61901425f166cca007cecdd8c8 = L.circleMarker(
+                [47.39167313281812, 8.505315600321229],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.968801143686086, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_c518060511003c1876d79bd3e4b1af54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_394b3c0244c6e0ab46c6c805112c73a4 = $(`<div id="html_394b3c0244c6e0ab46c6c805112c73a4" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z076</b><br>Ø pro Tag: 30,115<br>Messtage: 191<br>Regeneffekt: -0.1 %</div>`)[0];
+                popup_c518060511003c1876d79bd3e4b1af54.setContent(html_394b3c0244c6e0ab46c6c805112c73a4);
+            
+        
+
+        circle_marker_32c89f61901425f166cca007cecdd8c8.bindPopup(popup_c518060511003c1876d79bd3e4b1af54)
+        ;
+
+        
+    
+    
+            var circle_marker_1df1c1c531123218cd5f6524446b52ee = L.circleMarker(
+                [47.36882701019932, 8.528659109308853],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.348526674487509, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_7ed357e9c800f6785b1dc8da28af0ed9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18b5550989427cbee3445ba6b1b1cca5 = $(`<div id="html_18b5550989427cbee3445ba6b1b1cca5" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z077</b><br>Ø pro Tag: 23,065<br>Messtage: 360<br>Regeneffekt: -1.8 %</div>`)[0];
+                popup_7ed357e9c800f6785b1dc8da28af0ed9.setContent(html_18b5550989427cbee3445ba6b1b1cca5);
+            
+        
+
+        circle_marker_1df1c1c531123218cd5f6524446b52ee.bindPopup(popup_7ed357e9c800f6785b1dc8da28af0ed9)
+        ;
+
+        
+    
+    
+            var circle_marker_a42f02ce3fc6ae8de4a4525984a8b8af = L.circleMarker(
+                [47.369374072272684, 8.505346061025707],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.4972756702157906, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_1eb88b9b3ec140606db5d909472726e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a25d62b319b8544492f74f198d434971 = $(`<div id="html_a25d62b319b8544492f74f198d434971" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z078</b><br>Ø pro Tag: 7,607<br>Messtage: 357<br>Regeneffekt: -2.1 %</div>`)[0];
+                popup_1eb88b9b3ec140606db5d909472726e0.setContent(html_a25d62b319b8544492f74f198d434971);
+            
+        
+
+        circle_marker_a42f02ce3fc6ae8de4a4525984a8b8af.bindPopup(popup_1eb88b9b3ec140606db5d909472726e0)
+        ;
+
+        
+    
+    
+            var circle_marker_431e1aaa44a6bdc77b679ce7b26cb076 = L.circleMarker(
+                [47.347114922947426, 8.520002347569008],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.947582655770493, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_96a84c5f45dad96eda8e2ad9729506a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55413997f114b0e46428b8e8b7094754 = $(`<div id="html_55413997f114b0e46428b8e8b7094754" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z079</b><br>Ø pro Tag: 29,858<br>Messtage: 342<br>Regeneffekt: -1.8 %</div>`)[0];
+                popup_96a84c5f45dad96eda8e2ad9729506a1.setContent(html_55413997f114b0e46428b8e8b7094754);
+            
+        
+
+        circle_marker_431e1aaa44a6bdc77b679ce7b26cb076.bindPopup(popup_96a84c5f45dad96eda8e2ad9729506a1)
+        ;
+
+        
+    
+    
+            var circle_marker_07ce4fdc761cc662790984abb0e83f15 = L.circleMarker(
+                [47.3470554261341, 8.520121711850527],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.635647399175639, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_f983bc12aacf76e5d6aed5abff01b6e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b73fe9c8870b1add51bdb86e2aa3c334 = $(`<div id="html_b73fe9c8870b1add51bdb86e2aa3c334" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z080</b><br>Ø pro Tag: 26,212<br>Messtage: 350<br>Regeneffekt: -0.5 %</div>`)[0];
+                popup_f983bc12aacf76e5d6aed5abff01b6e2.setContent(html_b73fe9c8870b1add51bdb86e2aa3c334);
+            
+        
+
+        circle_marker_07ce4fdc761cc662790984abb0e83f15.bindPopup(popup_f983bc12aacf76e5d6aed5abff01b6e2)
+        ;
+
+        
+    
+    
+            var circle_marker_0a61fadd7f709cc7d797af9b2412f80c = L.circleMarker(
+                [47.38805488411203, 8.517444608368994],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.254491274035992, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_9a8829f7f1517d71b8654b50ef9b73d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_049356abf968627a83f22ba083034d4e = $(`<div id="html_049356abf968627a83f22ba083034d4e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z081</b><br>Ø pro Tag: 12,919<br>Messtage: 334<br>Regeneffekt: -0.5 %</div>`)[0];
+                popup_9a8829f7f1517d71b8654b50ef9b73d8.setContent(html_049356abf968627a83f22ba083034d4e);
+            
+        
+
+        circle_marker_0a61fadd7f709cc7d797af9b2412f80c.bindPopup(popup_9a8829f7f1517d71b8654b50ef9b73d8)
+        ;
+
+        
+    
+    
+            var circle_marker_46556a42c1efd610bd1e529f24bff4b6 = L.circleMarker(
+                [47.38316222642134, 8.515165216890997],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.710292572924761, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_1e3598a4f3922104d7fa99c771f81470 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adf2f877b3334a4db034e5eb2839bc44 = $(`<div id="html_adf2f877b3334a4db034e5eb2839bc44" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z082</b><br>Ø pro Tag: 16,792<br>Messtage: 357<br>Regeneffekt: +1.6 %</div>`)[0];
+                popup_1e3598a4f3922104d7fa99c771f81470.setContent(html_adf2f877b3334a4db034e5eb2839bc44);
+            
+        
+
+        circle_marker_46556a42c1efd610bd1e529f24bff4b6.bindPopup(popup_1e3598a4f3922104d7fa99c771f81470)
+        ;
+
+        
+    
+    
+            var circle_marker_ce6e82cc4fe0a029c0c67b789bfb5906 = L.circleMarker(
+                [47.383456957178055, 8.515613255748413],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.014774943860882, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_3317e930f3d6157e97b1d60f6326cc10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21c7b43f5cedd94fbf53a79211312d62 = $(`<div id="html_21c7b43f5cedd94fbf53a79211312d62" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z083</b><br>Ø pro Tag: 19,661<br>Messtage: 354<br>Regeneffekt: -0.1 %</div>`)[0];
+                popup_3317e930f3d6157e97b1d60f6326cc10.setContent(html_21c7b43f5cedd94fbf53a79211312d62);
+            
+        
+
+        circle_marker_ce6e82cc4fe0a029c0c67b789bfb5906.bindPopup(popup_3317e930f3d6157e97b1d60f6326cc10)
+        ;
+
+        
+    
+    
+            var circle_marker_7be594c41dc49a66ca821a895807f973 = L.circleMarker(
+                [47.36656277312666, 8.531835657530305],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.243549566680841, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_6b50b7dfb015ba9b9db9ba0d7bd9f79b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcf5c030e528076787e5f17c9d57467c = $(`<div id="html_bcf5c030e528076787e5f17c9d57467c" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z084</b><br>Ø pro Tag: 6,140<br>Messtage: 349<br>Regeneffekt: +2.3 %</div>`)[0];
+                popup_6b50b7dfb015ba9b9db9ba0d7bd9f79b.setContent(html_bcf5c030e528076787e5f17c9d57467c);
+            
+        
+
+        circle_marker_7be594c41dc49a66ca821a895807f973.bindPopup(popup_6b50b7dfb015ba9b9db9ba0d7bd9f79b)
+        ;
+
+        
+    
+    
+            var circle_marker_9aebf1fe3298cc36dc3a463eef192da6 = L.circleMarker(
+                [47.36655465676169, 8.531742812120696],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.972983251450128, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_bf7bdf35c5b0ff28f39eb875cae894cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28011ea4d720384cc04ea8f255c6bcec = $(`<div id="html_28011ea4d720384cc04ea8f255c6bcec" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z085</b><br>Ø pro Tag: 30,166<br>Messtage: 343<br>Regeneffekt: -18.8 %</div>`)[0];
+                popup_bf7bdf35c5b0ff28f39eb875cae894cb.setContent(html_28011ea4d720384cc04ea8f255c6bcec);
+            
+        
+
+        circle_marker_9aebf1fe3298cc36dc3a463eef192da6.bindPopup(popup_bf7bdf35c5b0ff28f39eb875cae894cb)
+        ;
+
+        
+    
+    
+            var circle_marker_7077311cd648cc1d5eaafceca009131c = L.circleMarker(
+                [47.41455927495322, 8.520496634375954],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.617581597265884, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_fcd1c337dbdb398d19b739db56a65c85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5a6cc7509364a8ef6b81f324e476088 = $(`<div id="html_a5a6cc7509364a8ef6b81f324e476088" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z086</b><br>Ø pro Tag: 8,358<br>Messtage: 279<br>Regeneffekt: +1.2 %</div>`)[0];
+                popup_fcd1c337dbdb398d19b739db56a65c85.setContent(html_a5a6cc7509364a8ef6b81f324e476088);
+            
+        
+
+        circle_marker_7077311cd648cc1d5eaafceca009131c.bindPopup(popup_fcd1c337dbdb398d19b739db56a65c85)
+        ;
+
+        
+    
+    
+            var circle_marker_0fa6243c692e3b59b84789931053419b = L.circleMarker(
+                [47.40422388092823, 8.533880431162403],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.815499956599795, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_18ed2ac0587901cd15f8e360c76e0c68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_359b2207861207ba8942c51a424eb88a = $(`<div id="html_359b2207861207ba8942c51a424eb88a" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z087</b><br>Ø pro Tag: 9,669<br>Messtage: 359<br>Regeneffekt: +1.6 %</div>`)[0];
+                popup_18ed2ac0587901cd15f8e360c76e0c68.setContent(html_359b2207861207ba8942c51a424eb88a);
+            
+        
+
+        circle_marker_0fa6243c692e3b59b84789931053419b.bindPopup(popup_18ed2ac0587901cd15f8e360c76e0c68)
+        ;
+
+        
+    
+    
+            var circle_marker_dff9decb4d9eeedcebf3a9caa2732a73 = L.circleMarker(
+                [47.40966822729526, 8.537424278824602],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.2697628604851054, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0cd0538b0d4906bc62e208e267ac0d8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84b7448a7b664d81075d247744eab86a = $(`<div id="html_84b7448a7b664d81075d247744eab86a" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z088</b><br>Ø pro Tag: 6,284<br>Messtage: 310<br>Regeneffekt: -0.2 %</div>`)[0];
+                popup_0cd0538b0d4906bc62e208e267ac0d8c.setContent(html_84b7448a7b664d81075d247744eab86a);
+            
+        
+
+        circle_marker_dff9decb4d9eeedcebf3a9caa2732a73.bindPopup(popup_0cd0538b0d4906bc62e208e267ac0d8c)
+        ;
+
+        
+    
+    
+            var circle_marker_a606e32835b556f5f7eec85cf8318170 = L.circleMarker(
+                [47.41086896104802, 8.563155833718579],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.176821973539855, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_1112e2729801bb601295013ef27d3368 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9223fceb23559f54cfb56f990ac1585b = $(`<div id="html_9223fceb23559f54cfb56f990ac1585b" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z089</b><br>Ø pro Tag: 5,780<br>Messtage: 358<br>Regeneffekt: +4.8 %</div>`)[0];
+                popup_1112e2729801bb601295013ef27d3368.setContent(html_9223fceb23559f54cfb56f990ac1585b);
+            
+        
+
+        circle_marker_a606e32835b556f5f7eec85cf8318170.bindPopup(popup_1112e2729801bb601295013ef27d3368)
+        ;
+
+        
+    
+    
+            var circle_marker_8888c41645e7708e7f8f835a4216e922 = L.circleMarker(
+                [47.406551427371085, 8.584211530000251],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.7821802886091795, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d9126b09e966c8277bcf02ab03ef0088 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab1674adabc94a48cb900ad16ea83e65 = $(`<div id="html_ab1674adabc94a48cb900ad16ea83e65" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z090</b><br>Ø pro Tag: 9,442<br>Messtage: 361<br>Regeneffekt: +4.0 %</div>`)[0];
+                popup_d9126b09e966c8277bcf02ab03ef0088.setContent(html_ab1674adabc94a48cb900ad16ea83e65);
+            
+        
+
+        circle_marker_8888c41645e7708e7f8f835a4216e922.bindPopup(popup_d9126b09e966c8277bcf02ab03ef0088)
+        ;
+
+        
+    
+    
+            var circle_marker_25f23253d6c12e67120576f82f33b445 = L.circleMarker(
+                [47.36604309216389, 8.533519686016595],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.4443917346022745, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_9d814597c711e4fe233dd5de70846f26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40b9d9c46515d85a30d71f120b3d088e = $(`<div id="html_40b9d9c46515d85a30d71f120b3d088e" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z091</b><br>Ø pro Tag: 7,288<br>Messtage: 357<br>Regeneffekt: +1.3 %</div>`)[0];
+                popup_9d814597c711e4fe233dd5de70846f26.setContent(html_40b9d9c46515d85a30d71f120b3d088e);
+            
+        
+
+        circle_marker_25f23253d6c12e67120576f82f33b445.bindPopup(popup_9d814597c711e4fe233dd5de70846f26)
+        ;
+
+        
+    
+    
+            var circle_marker_35b90c2701ce4ed6843641eb85623269 = L.circleMarker(
+                [47.39723844855568, 8.50303281319898],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.2323191014100345, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0074281512515d9ed019173fc99a400b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1ac54dad07aa4f1b0fd24eb0a4e3236 = $(`<div id="html_c1ac54dad07aa4f1b0fd24eb0a4e3236" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z092</b><br>Ø pro Tag: 6,078<br>Messtage: 352<br>Regeneffekt: +0.8 %</div>`)[0];
+                popup_0074281512515d9ed019173fc99a400b.setContent(html_c1ac54dad07aa4f1b0fd24eb0a4e3236);
+            
+        
+
+        circle_marker_35b90c2701ce4ed6843641eb85623269.bindPopup(popup_0074281512515d9ed019173fc99a400b)
+        ;
+
+        
+    
+    
+            var circle_marker_bf13a04ffaf4c9b5e11158539316292e = L.circleMarker(
+                [47.393791546556066, 8.508303780652897],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.846356573931782, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_3492fd776f5cb7f7b0ab07dbc08c2ed7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30222a7d60e604e055417ee09109355a = $(`<div id="html_30222a7d60e604e055417ee09109355a" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z093</b><br>Ø pro Tag: 4,158<br>Messtage: 361<br>Regeneffekt: -0.2 %</div>`)[0];
+                popup_3492fd776f5cb7f7b0ab07dbc08c2ed7.setContent(html_30222a7d60e604e055417ee09109355a);
+            
+        
+
+        circle_marker_bf13a04ffaf4c9b5e11158539316292e.bindPopup(popup_3492fd776f5cb7f7b0ab07dbc08c2ed7)
+        ;
+
+        
+    
+    
+            var circle_marker_94b773e05d26a9ec3b90b3668b686af6 = L.circleMarker(
+                [47.406732792290654, 8.551021170849818],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.587703182064339, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_386819ad7d8a0b616449c15d7d973ad1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_841c4732f64b03415443f16fc9a3ddef = $(`<div id="html_841c4732f64b03415443f16fc9a3ddef" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z095</b><br>Ø pro Tag: 8,168<br>Messtage: 360<br>Regeneffekt: +0.1 %</div>`)[0];
+                popup_386819ad7d8a0b616449c15d7d973ad1.setContent(html_841c4732f64b03415443f16fc9a3ddef);
+            
+        
+
+        circle_marker_94b773e05d26a9ec3b90b3668b686af6.bindPopup(popup_386819ad7d8a0b616449c15d7d973ad1)
+        ;
+
+        
+    
+    
+            var circle_marker_0511cafd1d43cbb03e70d4f096ae1feb = L.circleMarker(
+                [47.36054571448957, 8.596773509501578],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.277784311936157, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_a6338286b585a193053833103bea3711 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f3a5a8d289301d9081c0a0b8d5301b2 = $(`<div id="html_7f3a5a8d289301d9081c0a0b8d5301b2" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z096</b><br>Ø pro Tag: 6,329<br>Messtage: 350<br>Regeneffekt: -0.8 %</div>`)[0];
+                popup_a6338286b585a193053833103bea3711.setContent(html_7f3a5a8d289301d9081c0a0b8d5301b2);
+            
+        
+
+        circle_marker_0511cafd1d43cbb03e70d4f096ae1feb.bindPopup(popup_a6338286b585a193053833103bea3711)
+        ;
+
+        
+    
+    
+            var circle_marker_043cce61c6df4f4bc3cb3b46a5bf465a = L.circleMarker(
+                [47.40122554565329, 8.53449870187169],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.601637951568771, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_eb77f09c09d71952e0964d1967e6839c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4d416e878666748b7ce314ac6aa18d0 = $(`<div id="html_b4d416e878666748b7ce314ac6aa18d0" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z097</b><br>Ø pro Tag: 15,823<br>Messtage: 349<br>Regeneffekt: -1.3 %</div>`)[0];
+                popup_eb77f09c09d71952e0964d1967e6839c.setContent(html_b4d416e878666748b7ce314ac6aa18d0);
+            
+        
+
+        circle_marker_043cce61c6df4f4bc3cb3b46a5bf465a.bindPopup(popup_eb77f09c09d71952e0964d1967e6839c)
+        ;
+
+        
+    
+    
+            var circle_marker_b10b82248fe15095c5d0ee0a982bfee4 = L.circleMarker(
+                [47.37781147351969, 8.49883960044945],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.177825754463532, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_0d1ffb8d0e1a1170c298f086b5d5132c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6478325f8b7c78eb814b146172f7dff8 = $(`<div id="html_6478325f8b7c78eb814b146172f7dff8" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z098</b><br>Ø pro Tag: 5,785<br>Messtage: 336<br>Regeneffekt: +0.6 %</div>`)[0];
+                popup_0d1ffb8d0e1a1170c298f086b5d5132c.setContent(html_6478325f8b7c78eb814b146172f7dff8);
+            
+        
+
+        circle_marker_b10b82248fe15095c5d0ee0a982bfee4.bindPopup(popup_0d1ffb8d0e1a1170c298f086b5d5132c)
+        ;
+
+        
+    
+    
+            var circle_marker_2d8f8ceb9da57134dd17867e1b382bbb = L.circleMarker(
+                [47.377895402570495, 8.492826578362257],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.341440075705085, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_e4356004017948389c2cbab89c05881f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1791f871c34efd705e2b568f4b686da9 = $(`<div id="html_1791f871c34efd705e2b568f4b686da9" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z099</b><br>Ø pro Tag: 6,687<br>Messtage: 349<br>Regeneffekt: +0.4 %</div>`)[0];
+                popup_e4356004017948389c2cbab89c05881f.setContent(html_1791f871c34efd705e2b568f4b686da9);
+            
+        
+
+        circle_marker_2d8f8ceb9da57134dd17867e1b382bbb.bindPopup(popup_e4356004017948389c2cbab89c05881f)
+        ;
+
+        
+    
+    
+            var circle_marker_d49c555372a8746142f22306d53c5f70 = L.circleMarker(
+                [47.38225481737531, 8.488343638038742],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.958609769234769, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_5166d121f4ed1b254f2bf912e22fb3a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_093c93f5e4cfcacca08107bb7ec2cc43 = $(`<div id="html_093c93f5e4cfcacca08107bb7ec2cc43" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z100</b><br>Ø pro Tag: 10,677<br>Messtage: 351<br>Regeneffekt: +2.8 %</div>`)[0];
+                popup_5166d121f4ed1b254f2bf912e22fb3a6.setContent(html_093c93f5e4cfcacca08107bb7ec2cc43);
+            
+        
+
+        circle_marker_d49c555372a8746142f22306d53c5f70.bindPopup(popup_5166d121f4ed1b254f2bf912e22fb3a6)
+        ;
+
+        
+    
+    
+            var circle_marker_c2305cfdf58b400e7ab8aba73b24b5a1 = L.circleMarker(
+                [47.381976424759245, 8.483666891775396],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.575535012636849, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_4bede4483fb7513f3a30397da900eb3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_843132654567dac7b24ee604dc5c0472 = $(`<div id="html_843132654567dac7b24ee604dc5c0472" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z101</b><br>Ø pro Tag: 8,091<br>Messtage: 351<br>Regeneffekt: +1.1 %</div>`)[0];
+                popup_4bede4483fb7513f3a30397da900eb3c.setContent(html_843132654567dac7b24ee604dc5c0472);
+            
+        
+
+        circle_marker_c2305cfdf58b400e7ab8aba73b24b5a1.bindPopup(popup_4bede4483fb7513f3a30397da900eb3c)
+        ;
+
+        
+    
+    
+            var circle_marker_0d40ef2d8317a9e5a4bb05935b646d41 = L.circleMarker(
+                [47.390247526900005, 8.480160055951567],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.107330272843836, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_b026597f387d401b80303ee60d9d998d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_645ee3cc1a84c8a30309eea4977e7592 = $(`<div id="html_645ee3cc1a84c8a30309eea4977e7592" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z102</b><br>Ø pro Tag: 11,777<br>Messtage: 353<br>Regeneffekt: +2.6 %</div>`)[0];
+                popup_b026597f387d401b80303ee60d9d998d.setContent(html_645ee3cc1a84c8a30309eea4977e7592);
+            
+        
+
+        circle_marker_0d40ef2d8317a9e5a4bb05935b646d41.bindPopup(popup_b026597f387d401b80303ee60d9d998d)
+        ;
+
+        
+    
+    
+            var circle_marker_e3b711ef74b0d9491f7612641e2bd734 = L.circleMarker(
+                [47.39185136055041, 8.481511688460825],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.463257014581238, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_be562043b3da04368930793c626a80c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb676abd497835a319221123428d5fc6 = $(`<div id="html_eb676abd497835a319221123428d5fc6" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z103</b><br>Ø pro Tag: 7,401<br>Messtage: 353<br>Regeneffekt: +0.8 %</div>`)[0];
+                popup_be562043b3da04368930793c626a80c3.setContent(html_eb676abd497835a319221123428d5fc6);
+            
+        
+
+        circle_marker_e3b711ef74b0d9491f7612641e2bd734.bindPopup(popup_be562043b3da04368930793c626a80c3)
+        ;
+
+        
+    
+    
+            var circle_marker_cbee3d24465d2a24ed52f37b5babe492 = L.circleMarker(
+                [47.395914023363595, 8.485343085960778],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.465087311339149, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_7d3f3a0a6082303c9b774b1dfe98df0c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a1b0ef5538ee12f494d8c7e920494f4 = $(`<div id="html_4a1b0ef5538ee12f494d8c7e920494f4" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z104</b><br>Ø pro Tag: 2,618<br>Messtage: 345<br>Regeneffekt: +6.6 %</div>`)[0];
+                popup_7d3f3a0a6082303c9b774b1dfe98df0c.setContent(html_4a1b0ef5538ee12f494d8c7e920494f4);
+            
+        
+
+        circle_marker_cbee3d24465d2a24ed52f37b5babe492.bindPopup(popup_7d3f3a0a6082303c9b774b1dfe98df0c)
+        ;
+
+        
+    
+    
+            var circle_marker_886ce547441c874d786f031273380059 = L.circleMarker(
+                [47.354547965104096, 8.574064754077389],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.724244580330578, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_c005b40a660445d26b6b330a715800fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4829c555be758983d0be11dfd400f30 = $(`<div id="html_e4829c555be758983d0be11dfd400f30" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z105</b><br>Ø pro Tag: 3,626<br>Messtage: 359<br>Regeneffekt: +2.6 %</div>`)[0];
+                popup_c005b40a660445d26b6b330a715800fe.setContent(html_e4829c555be758983d0be11dfd400f30);
+            
+        
+
+        circle_marker_886ce547441c874d786f031273380059.bindPopup(popup_c005b40a660445d26b6b330a715800fe)
+        ;
+
+        
+    
+    
+            var circle_marker_a06138b1c41796485dbfa6efe39a7160 = L.circleMarker(
+                [47.3816650441751, 8.571740704913662],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6165188376349064, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_1d75708482622d1ac26612bdaec3211d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92beb93f81787584afb420741f9d74c5 = $(`<div id="html_92beb93f81787584afb420741f9d74c5" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z106</b><br>Ø pro Tag: 3,187<br>Messtage: 298<br>Regeneffekt: -12.2 %</div>`)[0];
+                popup_1d75708482622d1ac26612bdaec3211d.setContent(html_92beb93f81787584afb420741f9d74c5);
+            
+        
+
+        circle_marker_a06138b1c41796485dbfa6efe39a7160.bindPopup(popup_1d75708482622d1ac26612bdaec3211d)
+        ;
+
+        
+    
+    
+            var circle_marker_d15a1d73a523c57c59b6641a8983f9b2 = L.circleMarker(
+                [47.37863189074083, 8.574973872717592],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.895283153900597, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_96181c129ed38bb814a865567ea783ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ea51e310c8f3594008fed1798774238 = $(`<div id="html_0ea51e310c8f3594008fed1798774238" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z107</b><br>Ø pro Tag: 4,382<br>Messtage: 299<br>Regeneffekt: -3.5 %</div>`)[0];
+                popup_96181c129ed38bb814a865567ea783ff.setContent(html_0ea51e310c8f3594008fed1798774238);
+            
+        
+
+        circle_marker_d15a1d73a523c57c59b6641a8983f9b2.bindPopup(popup_96181c129ed38bb814a865567ea783ff)
+        ;
+
+        
+    
+    
+            var circle_marker_096022cb812cdfae9c20b9284d8018f2 = L.circleMarker(
+                [47.378526111626364, 8.574966121552066],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.826866517970914, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_895eb4ac42249d07b46c1eef6bd682be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_845425542c355dd756521e5f820caacd = $(`<div id="html_845425542c355dd756521e5f820caacd" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z108</b><br>Ø pro Tag: 4,071<br>Messtage: 299<br>Regeneffekt: -1.8 %</div>`)[0];
+                popup_895eb4ac42249d07b46c1eef6bd682be.setContent(html_845425542c355dd756521e5f820caacd);
+            
+        
+
+        circle_marker_096022cb812cdfae9c20b9284d8018f2.bindPopup(popup_895eb4ac42249d07b46c1eef6bd682be)
+        ;
+
+        
+    
+    
+            var circle_marker_e564eaebd286fcdfda81d6019bb59145 = L.circleMarker(
+                [47.36937131988884, 8.525809752474817],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.663889147647991, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_b4d782b8de1b7d1ad80ac22b4d2f98ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03645dde50310400a82c43fe44d6fc52 = $(`<div id="html_03645dde50310400a82c43fe44d6fc52" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z109</b><br>Ø pro Tag: 16,374<br>Messtage: 136<br>Regeneffekt: -2.1 %</div>`)[0];
+                popup_b4d782b8de1b7d1ad80ac22b4d2f98ce.setContent(html_03645dde50310400a82c43fe44d6fc52);
+            
+        
+
+        circle_marker_e564eaebd286fcdfda81d6019bb59145.bindPopup(popup_b4d782b8de1b7d1ad80ac22b4d2f98ce)
+        ;
+
+        
+    
+    
+            var circle_marker_fb847e8e862a95a74d476f7bf4d12a0f = L.circleMarker(
+                [47.4099855654819, 8.569842600546684],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.69037616981498, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_87adab30de0c10247bf149a8e6e58d4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7481edee49b8ebf1ac971d02bdf050ec = $(`<div id="html_7481edee49b8ebf1ac971d02bdf050ec" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z110</b><br>Ø pro Tag: 3,485<br>Messtage: 150<br>Regeneffekt: +2.1 %</div>`)[0];
+                popup_87adab30de0c10247bf149a8e6e58d4c.setContent(html_7481edee49b8ebf1ac971d02bdf050ec);
+            
+        
+
+        circle_marker_fb847e8e862a95a74d476f7bf4d12a0f.bindPopup(popup_87adab30de0c10247bf149a8e6e58d4c)
+        ;
+
+        
+    
+    
+            var circle_marker_49375930ef8d584bd4d22fa0097370da = L.circleMarker(
+                [47.41451607881105, 8.559208661407045],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#257de0", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.88338528253883, "stroke": true, "weight": 1}
+            ).addTo(feature_group_7aad6b7e83b9132c848461e7635c1e29);
+        
+    
+        var popup_d2a42266f8e12a64ff60c8d4a2ab1a34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c06ead20c302e3951fbc71394dbccb35 = $(`<div id="html_c06ead20c302e3951fbc71394dbccb35" style="width: 100.0%; height: 100.0%;"><b>Auto, Zählstelle Z111</b><br>Ø pro Tag: 4,327<br>Messtage: 60<br>Regeneffekt: +4.3 %</div>`)[0];
+                popup_d2a42266f8e12a64ff60c8d4a2ab1a34.setContent(html_c06ead20c302e3951fbc71394dbccb35);
+            
+        
+
+        circle_marker_49375930ef8d584bd4d22fa0097370da.bindPopup(popup_d2a42266f8e12a64ff60c8d4a2ab1a34)
+        ;
+
+        
+    
+    
+            feature_group_7aad6b7e83b9132c848461e7635c1e29.addTo(map_d4141b54b0e1f40eb89a38f244f20d7b);
+        
+    
+            var feature_group_47e9e6dcc42756b5afedddddbccdd9b0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_b3cedcb4410e0cf5e4beaaaa454da03d = L.circleMarker(
+                [47.342889747320086, 8.537279248972249],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47230", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.134653433064989, "stroke": true, "weight": 1}
+            ).addTo(feature_group_47e9e6dcc42756b5afedddddbccdd9b0);
+        
+    
+        var popup_2b2b8723c4a001e2b10a37662a3e09e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c323d08d8f8253bcdd676fce7394bd26 = $(`<div id="html_c323d08d8f8253bcdd676fce7394bd26" style="width: 100.0%; height: 100.0%;"><b>Fuss, Zählstelle 3015</b><br>Ø pro Tag: 1,570<br>Messtage: 721<br>Regeneffekt: -41.0 %</div>`)[0];
+                popup_2b2b8723c4a001e2b10a37662a3e09e0.setContent(html_c323d08d8f8253bcdd676fce7394bd26);
+            
+        
+
+        circle_marker_b3cedcb4410e0cf5e4beaaaa454da03d.bindPopup(popup_2b2b8723c4a001e2b10a37662a3e09e0)
+        ;
+
+        
+    
+    
+            var circle_marker_89daad4d1473640f79e40b2155d31189 = L.circleMarker(
+                [47.370348337271274, 8.543326869585892],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47230", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.699584710935412, "stroke": true, "weight": 1}
+            ).addTo(feature_group_47e9e6dcc42756b5afedddddbccdd9b0);
+        
+    
+        var popup_7fc3bb978b154be42553954f99b6c694 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_512e1d89ff7bb4c73884183ba6ac4371 = $(`<div id="html_512e1d89ff7bb4c73884183ba6ac4371" style="width: 100.0%; height: 100.0%;"><b>Fuss, Zählstelle 3279</b><br>Ø pro Tag: 3,523<br>Messtage: 441<br>Regeneffekt: +1.4 %</div>`)[0];
+                popup_7fc3bb978b154be42553954f99b6c694.setContent(html_512e1d89ff7bb4c73884183ba6ac4371);
+            
+        
+
+        circle_marker_89daad4d1473640f79e40b2155d31189.bindPopup(popup_7fc3bb978b154be42553954f99b6c694)
+        ;
+
+        
+    
+    
+            var circle_marker_5470c7940d2ac0c22030d333dd67bd4c = L.circleMarker(
+                [47.38861407588071, 8.526619038314994],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47230", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.346384000985767, "stroke": true, "weight": 1}
+            ).addTo(feature_group_47e9e6dcc42756b5afedddddbccdd9b0);
+        
+    
+        var popup_7b7c56b5536a27e91e04ac9786831d0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_874c4fa25f0ce74e870344d50bc8d516 = $(`<div id="html_874c4fa25f0ce74e870344d50bc8d516" style="width: 100.0%; height: 100.0%;"><b>Fuss, Zählstelle 4246</b><br>Ø pro Tag: 2,211<br>Messtage: 326<br>Regeneffekt: -29.7 %</div>`)[0];
+                popup_7b7c56b5536a27e91e04ac9786831d0a.setContent(html_874c4fa25f0ce74e870344d50bc8d516);
+            
+        
+
+        circle_marker_5470c7940d2ac0c22030d333dd67bd4c.bindPopup(popup_7b7c56b5536a27e91e04ac9786831d0a)
+        ;
+
+        
+    
+    
+            feature_group_47e9e6dcc42756b5afedddddbccdd9b0.addTo(map_d4141b54b0e1f40eb89a38f244f20d7b);
+        
+    
+            var feature_group_a770a590b6ac0230a962e02b2ba2962d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_9ee3ac027a3622987a35d3eae9a745a8 = L.circleMarker(
+                [47.38363307836074, 8.51581613802023],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.459569616605546, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_25b7dc788181edd85fc667743ef7ce8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c998fcf9f78014b364bb83b43489679 = $(`<div id="html_9c998fcf9f78014b364bb83b43489679" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 1037</b><br>Ø pro Tag: 2,599<br>Messtage: 728<br>Regeneffekt: -29.3 %</div>`)[0];
+                popup_25b7dc788181edd85fc667743ef7ce8d.setContent(html_9c998fcf9f78014b364bb83b43489679);
+            
+        
+
+        circle_marker_9ee3ac027a3622987a35d3eae9a745a8.bindPopup(popup_25b7dc788181edd85fc667743ef7ce8d)
+        ;
+
+        
+    
+    
+            var circle_marker_e7d98a2af08a897e24485fe6056f7f49 = L.circleMarker(
+                [47.369123971753616, 8.543433901971934],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.787300905514517, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_8ee895f41ab8e45981062b2d56a191ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35b0f8d2e3359f76bd3584172f919bf2 = $(`<div id="html_35b0f8d2e3359f76bd3584172f919bf2" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2982</b><br>Ø pro Tag: 756<br>Messtage: 126<br>Regeneffekt: -45.3 %</div>`)[0];
+                popup_8ee895f41ab8e45981062b2d56a191ee.setContent(html_35b0f8d2e3359f76bd3584172f919bf2);
+            
+        
+
+        circle_marker_e7d98a2af08a897e24485fe6056f7f49.bindPopup(popup_8ee895f41ab8e45981062b2d56a191ee)
+        ;
+
+        
+    
+    
+            var circle_marker_cf4aace9850cdbce6aa15100a2b2ba56 = L.circleMarker(
+                [47.413073900818276, 8.559332950784865],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.813670172965835, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_fc6a76df17b6058def5530108547f3cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_794d84f2703e442bb49dd659f69ea1f4 = $(`<div id="html_794d84f2703e442bb49dd659f69ea1f4" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2986</b><br>Ø pro Tag: 808<br>Messtage: 468<br>Regeneffekt: -41.6 %</div>`)[0];
+                popup_fc6a76df17b6058def5530108547f3cc.setContent(html_794d84f2703e442bb49dd659f69ea1f4);
+            
+        
+
+        circle_marker_cf4aace9850cdbce6aa15100a2b2ba56.bindPopup(popup_fc6a76df17b6058def5530108547f3cc)
+        ;
+
+        
+    
+    
+            var circle_marker_1d4cbc786cf488a62f771403062d9d6d = L.circleMarker(
+                [47.38061162309075, 8.528190553163558],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.708000435744411, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_3dfee7fe71dcda8e7bd00fe30b0f350f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6f5ca03807c06407a9a359047680e81 = $(`<div id="html_a6f5ca03807c06407a9a359047680e81" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2989</b><br>Ø pro Tag: 3,558<br>Messtage: 728<br>Regeneffekt: -29.0 %</div>`)[0];
+                popup_3dfee7fe71dcda8e7bd00fe30b0f350f.setContent(html_a6f5ca03807c06407a9a359047680e81);
+            
+        
+
+        circle_marker_1d4cbc786cf488a62f771403062d9d6d.bindPopup(popup_3dfee7fe71dcda8e7bd00fe30b0f350f)
+        ;
+
+        
+    
+    
+            var circle_marker_0fd632c94f5a38639e3837b7a1d544b6 = L.circleMarker(
+                [47.37154938994078, 8.534334563689338],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.989743423889488, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_4894a602363dfe0e13426e84f4e5f62b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f22903515e1450262c2c2a2f3f29028 = $(`<div id="html_8f22903515e1450262c2c2a2f3f29028" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2991</b><br>Ø pro Tag: 1,195<br>Messtage: 594<br>Regeneffekt: -7.1 %</div>`)[0];
+                popup_4894a602363dfe0e13426e84f4e5f62b.setContent(html_8f22903515e1450262c2c2a2f3f29028);
+            
+        
+
+        circle_marker_0fd632c94f5a38639e3837b7a1d544b6.bindPopup(popup_4894a602363dfe0e13426e84f4e5f62b)
+        ;
+
+        
+    
+    
+            var circle_marker_3da1e48da1e016d3a560d9cbf62c23ed = L.circleMarker(
+                [47.382436160809256, 8.54537859267952],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.1198407481187616, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_74b5b2572330780e887d858735dddb39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bce72feb6ede6164d0383ac763eb5cff = $(`<div id="html_bce72feb6ede6164d0383ac763eb5cff" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2993</b><br>Ø pro Tag: 1,530<br>Messtage: 681<br>Regeneffekt: -28.0 %</div>`)[0];
+                popup_74b5b2572330780e887d858735dddb39.setContent(html_bce72feb6ede6164d0383ac763eb5cff);
+            
+        
+
+        circle_marker_3da1e48da1e016d3a560d9cbf62c23ed.bindPopup(popup_74b5b2572330780e887d858735dddb39)
+        ;
+
+        
+    
+    
+            var circle_marker_7963a47791957d10cb09e114e37c6eec = L.circleMarker(
+                [47.38499919794866, 8.536955366902642],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.9443077384435625, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_beebec0befab2015454ff298418f7480 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f14ac33258f71cf8bab381a4adc04799 = $(`<div id="html_f14ac33258f71cf8bab381a4adc04799" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 2997</b><br>Ø pro Tag: 1,088<br>Messtage: 728<br>Regeneffekt: -44.6 %</div>`)[0];
+                popup_beebec0befab2015454ff298418f7480.setContent(html_f14ac33258f71cf8bab381a4adc04799);
+            
+        
+
+        circle_marker_7963a47791957d10cb09e114e37c6eec.bindPopup(popup_beebec0befab2015454ff298418f7480)
+        ;
+
+        
+    
+    
+            var circle_marker_6250bdea9f870b74f1da57bdf2808ea1 = L.circleMarker(
+                [47.38687404539735, 8.495060753778457],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.929996656364782, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_61611f4e4a741cec77b31108ef4ed186 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f769b3e1d8306499bd72dd64bf0d2263 = $(`<div id="html_f769b3e1d8306499bd72dd64bf0d2263" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 3003</b><br>Ø pro Tag: 1,055<br>Messtage: 701<br>Regeneffekt: -36.4 %</div>`)[0];
+                popup_61611f4e4a741cec77b31108ef4ed186.setContent(html_f769b3e1d8306499bd72dd64bf0d2263);
+            
+        
+
+        circle_marker_6250bdea9f870b74f1da57bdf2808ea1.bindPopup(popup_61611f4e4a741cec77b31108ef4ed186)
+        ;
+
+        
+    
+    
+            var circle_marker_d839d1dea1c5882a099810b6b2f87b91 = L.circleMarker(
+                [47.39891185000497, 8.53345327871236],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.085048714520896, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_a265ef889844dc2ccb36319549ee7e31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a54e6e0fc3d1bbc9c306d7db5516206 = $(`<div id="html_8a54e6e0fc3d1bbc9c306d7db5516206" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 3012</b><br>Ø pro Tag: 1,436<br>Messtage: 727<br>Regeneffekt: -33.1 %</div>`)[0];
+                popup_a265ef889844dc2ccb36319549ee7e31.setContent(html_8a54e6e0fc3d1bbc9c306d7db5516206);
+            
+        
+
+        circle_marker_d839d1dea1c5882a099810b6b2f87b91.bindPopup(popup_a265ef889844dc2ccb36319549ee7e31)
+        ;
+
+        
+    
+    
+            var circle_marker_10346ad0950ae66f692aabcd6e56069b = L.circleMarker(
+                [47.38064522361518, 8.528442863690023],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.854523731519086, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_a8e99be835b37af666d7a517fece6e1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7cdfe2309ea610ce1c666c87231bdc5 = $(`<div id="html_e7cdfe2309ea610ce1c666c87231bdc5" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4241</b><br>Ø pro Tag: 891<br>Messtage: 728<br>Regeneffekt: -26.2 %</div>`)[0];
+                popup_a8e99be835b37af666d7a517fece6e1c.setContent(html_e7cdfe2309ea610ce1c666c87231bdc5);
+            
+        
+
+        circle_marker_10346ad0950ae66f692aabcd6e56069b.bindPopup(popup_a8e99be835b37af666d7a517fece6e1c)
+        ;
+
+        
+    
+    
+            var circle_marker_0cc8b83470c3b2262c7a5e0832fa498a = L.circleMarker(
+                [47.381746410504206, 8.528995126439215],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.9435219680583105, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_ddab0007b83b3d0d1435f3c90fc841bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b185ae75596c6e69e739591f3bfffea = $(`<div id="html_5b185ae75596c6e69e739591f3bfffea" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4242</b><br>Ø pro Tag: 1,086<br>Messtage: 726<br>Regeneffekt: -27.6 %</div>`)[0];
+                popup_ddab0007b83b3d0d1435f3c90fc841bc.setContent(html_5b185ae75596c6e69e739591f3bfffea);
+            
+        
+
+        circle_marker_0cc8b83470c3b2262c7a5e0832fa498a.bindPopup(popup_ddab0007b83b3d0d1435f3c90fc841bc)
+        ;
+
+        
+    
+    
+            var circle_marker_2f7727a7d43d6b63871e874ce8088a87 = L.circleMarker(
+                [47.38049246120339, 8.52842649666216],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.592036268160701, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_5a0bbecbea0f9e2266d0debd32ac40ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c02d7b01c5d8d80a510a9e371bd1545a = $(`<div id="html_c02d7b01c5d8d80a510a9e371bd1545a" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4249</b><br>Ø pro Tag: 3,092<br>Messtage: 727<br>Regeneffekt: -23.2 %</div>`)[0];
+                popup_5a0bbecbea0f9e2266d0debd32ac40ff.setContent(html_c02d7b01c5d8d80a510a9e371bd1545a);
+            
+        
+
+        circle_marker_2f7727a7d43d6b63871e874ce8088a87.bindPopup(popup_5a0bbecbea0f9e2266d0debd32ac40ff)
+        ;
+
+        
+    
+    
+            var circle_marker_55beec5824b4242e68c2c8d96456a09b = L.circleMarker(
+                [47.36457279326244, 8.53584609744883],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5081902749982286, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_5b2935f5c389bdd991746a695495fb21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc6d850c4c8d3a4e100777b5cb4bb2db = $(`<div id="html_dc6d850c4c8d3a4e100777b5cb4bb2db" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4255</b><br>Ø pro Tag: 315<br>Messtage: 729<br>Regeneffekt: -46.9 %</div>`)[0];
+                popup_5b2935f5c389bdd991746a695495fb21.setContent(html_dc6d850c4c8d3a4e100777b5cb4bb2db);
+            
+        
+
+        circle_marker_55beec5824b4242e68c2c8d96456a09b.bindPopup(popup_5b2935f5c389bdd991746a695495fb21)
+        ;
+
+        
+    
+    
+            var circle_marker_b98676a4a123d52b427d9093b0ae3df2 = L.circleMarker(
+                [47.41364261857149, 8.523287342645858],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.663919819153543, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_524441e9b7c20a941602496e10f76383 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1914657b6e1948082b9f352432cb05cf = $(`<div id="html_1914657b6e1948082b9f352432cb05cf" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4257</b><br>Ø pro Tag: 538<br>Messtage: 424<br>Regeneffekt: -25.3 %</div>`)[0];
+                popup_524441e9b7c20a941602496e10f76383.setContent(html_1914657b6e1948082b9f352432cb05cf);
+            
+        
+
+        circle_marker_b98676a4a123d52b427d9093b0ae3df2.bindPopup(popup_524441e9b7c20a941602496e10f76383)
+        ;
+
+        
+    
+    
+            var circle_marker_7fe791652d7d5acc29b5665c070d38fa = L.circleMarker(
+                [47.400750960057216, 8.53396801401417],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.909611701940406, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_9c2b7993a237467fe13abc7925318bbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09097e86b95b3e764c39e0e7f866752f = $(`<div id="html_09097e86b95b3e764c39e0e7f866752f" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4258</b><br>Ø pro Tag: 1,009<br>Messtage: 727<br>Regeneffekt: -31.9 %</div>`)[0];
+                popup_9c2b7993a237467fe13abc7925318bbe.setContent(html_09097e86b95b3e764c39e0e7f866752f);
+            
+        
+
+        circle_marker_7fe791652d7d5acc29b5665c070d38fa.bindPopup(popup_9c2b7993a237467fe13abc7925318bbe)
+        ;
+
+        
+    
+    
+            var circle_marker_6894d74b80ff4e732d7872883faffebb = L.circleMarker(
+                [47.36918689620064, 8.529241370739207],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.287037267110136, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_d99593ad6b1fc41e9b37fa97fb8295a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4dcf4c12276e982a30362a0e148ce05 = $(`<div id="html_f4dcf4c12276e982a30362a0e148ce05" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4259</b><br>Ø pro Tag: 2,021<br>Messtage: 689<br>Regeneffekt: -36.0 %</div>`)[0];
+                popup_d99593ad6b1fc41e9b37fa97fb8295a6.setContent(html_f4dcf4c12276e982a30362a0e148ce05);
+            
+        
+
+        circle_marker_6894d74b80ff4e732d7872883faffebb.bindPopup(popup_d99593ad6b1fc41e9b37fa97fb8295a6)
+        ;
+
+        
+    
+    
+            var circle_marker_2670500f75d3a68846b1f0b6cfeeaa72 = L.circleMarker(
+                [47.37501498137878, 8.534074755703184],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.792105262578437, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_2de2857b82c82fe6789eb0784141b59f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9579b467fa6a8bfef7d2158f55241bf1 = $(`<div id="html_9579b467fa6a8bfef7d2158f55241bf1" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4262</b><br>Ø pro Tag: 765<br>Messtage: 727<br>Regeneffekt: -26.0 %</div>`)[0];
+                popup_2de2857b82c82fe6789eb0784141b59f.setContent(html_9579b467fa6a8bfef7d2158f55241bf1);
+            
+        
+
+        circle_marker_2670500f75d3a68846b1f0b6cfeeaa72.bindPopup(popup_2de2857b82c82fe6789eb0784141b59f)
+        ;
+
+        
+    
+    
+            var circle_marker_41dd0db51e76dd033d0397f3b79ea64e = L.circleMarker(
+                [47.41014795849583, 8.54371501513895],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.7350779884274505, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_15d17090b5f7a42c662f44c4bffc953b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f68d995beb7da3fba787d4b73b318e6 = $(`<div id="html_8f68d995beb7da3fba787d4b73b318e6" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4263</b><br>Ø pro Tag: 659<br>Messtage: 453<br>Regeneffekt: -18.9 %</div>`)[0];
+                popup_15d17090b5f7a42c662f44c4bffc953b.setContent(html_8f68d995beb7da3fba787d4b73b318e6);
+            
+        
+
+        circle_marker_41dd0db51e76dd033d0397f3b79ea64e.bindPopup(popup_15d17090b5f7a42c662f44c4bffc953b)
+        ;
+
+        
+    
+    
+            var circle_marker_84ee26050655d2ee081548b94250896c = L.circleMarker(
+                [47.37480625343212, 8.515134566713373],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.335720617462325, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_fa76f4e9966af708b9c3d98ecb7cbcf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8dd77a261104735615d5cac07061f45a = $(`<div id="html_8dd77a261104735615d5cac07061f45a" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4266</b><br>Ø pro Tag: 2,176<br>Messtage: 723<br>Regeneffekt: -22.4 %</div>`)[0];
+                popup_fa76f4e9966af708b9c3d98ecb7cbcf8.setContent(html_8dd77a261104735615d5cac07061f45a);
+            
+        
+
+        circle_marker_84ee26050655d2ee081548b94250896c.bindPopup(popup_fa76f4e9966af708b9c3d98ecb7cbcf8)
+        ;
+
+        
+    
+    
+            var circle_marker_c2756311ed0b00f4bae292ed8c44fe24 = L.circleMarker(
+                [47.36914069216515, 8.543566653740715],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.3571003730481195, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_1fa2b172f17ccb3a86a3c9f799d470dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f61537014fe75f81f8fb03797bf25005 = $(`<div id="html_f61537014fe75f81f8fb03797bf25005" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4267</b><br>Ø pro Tag: 2,246<br>Messtage: 727<br>Regeneffekt: -26.3 %</div>`)[0];
+                popup_1fa2b172f17ccb3a86a3c9f799d470dc.setContent(html_f61537014fe75f81f8fb03797bf25005);
+            
+        
+
+        circle_marker_c2756311ed0b00f4bae292ed8c44fe24.bindPopup(popup_1fa2b172f17ccb3a86a3c9f799d470dc)
+        ;
+
+        
+    
+    
+            var circle_marker_eefc2aeec7e466b98328205fba1953a9 = L.circleMarker(
+                [47.34728837899211, 8.526834751838223],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.777130731026287, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_a8bb3fb868f57165a99b4cb233c415ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14068f0918724d083d9f04a58ec25bcd = $(`<div id="html_14068f0918724d083d9f04a58ec25bcd" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4269</b><br>Ø pro Tag: 737<br>Messtage: 678<br>Regeneffekt: -25.5 %</div>`)[0];
+                popup_a8bb3fb868f57165a99b4cb233c415ec.setContent(html_14068f0918724d083d9f04a58ec25bcd);
+            
+        
+
+        circle_marker_eefc2aeec7e466b98328205fba1953a9.bindPopup(popup_a8bb3fb868f57165a99b4cb233c415ec)
+        ;
+
+        
+    
+    
+            var circle_marker_7d845d05df3ff90d6adc4d00151b1063 = L.circleMarker(
+                [47.3645832435799, 8.550740626528649],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.258795102179417, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_c2d108cebbd8077e1d123edc33162b6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0cfa0f0f942ef0baa89acd925dcaef7 = $(`<div id="html_a0cfa0f0f942ef0baa89acd925dcaef7" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4270</b><br>Ø pro Tag: 1,933<br>Messtage: 724<br>Regeneffekt: -33.8 %</div>`)[0];
+                popup_c2d108cebbd8077e1d123edc33162b6f.setContent(html_a0cfa0f0f942ef0baa89acd925dcaef7);
+            
+        
+
+        circle_marker_7d845d05df3ff90d6adc4d00151b1063.bindPopup(popup_c2d108cebbd8077e1d123edc33162b6f)
+        ;
+
+        
+    
+    
+            var circle_marker_a6cdbcd69f2578495f8f59769c19b42e = L.circleMarker(
+                [47.376962596641384, 8.535478756310495],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.582569396767616, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_ee7a0eb42eb868aa2d5ced65343b2e7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2759cfc058ba3636065ff9969337ebc6 = $(`<div id="html_2759cfc058ba3636065ff9969337ebc6" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4272</b><br>Ø pro Tag: 3,055<br>Messtage: 239<br>Regeneffekt: -26.4 %</div>`)[0];
+                popup_ee7a0eb42eb868aa2d5ced65343b2e7e.setContent(html_2759cfc058ba3636065ff9969337ebc6);
+            
+        
+
+        circle_marker_a6cdbcd69f2578495f8f59769c19b42e.bindPopup(popup_ee7a0eb42eb868aa2d5ced65343b2e7e)
+        ;
+
+        
+    
+    
+            var circle_marker_db160a21b3ec5097469e646b5e8eb943 = L.circleMarker(
+                [47.37922068067226, 8.53733952006421],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.4039271564845155, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_ad8397ce3ea3e4b45bd7e27dee38f2ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b76fa39f182d215e2e9dcf09b6414c73 = $(`<div id="html_b76fa39f182d215e2e9dcf09b6414c73" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 4273</b><br>Ø pro Tag: 2,404<br>Messtage: 224<br>Regeneffekt: -29.3 %</div>`)[0];
+                popup_ad8397ce3ea3e4b45bd7e27dee38f2ab.setContent(html_b76fa39f182d215e2e9dcf09b6414c73);
+            
+        
+
+        circle_marker_db160a21b3ec5097469e646b5e8eb943.bindPopup(popup_ad8397ce3ea3e4b45bd7e27dee38f2ab)
+        ;
+
+        
+    
+    
+            var circle_marker_d2e5a1e70f348e3f3f3f33da9b92a7e7 = L.circleMarker(
+                [47.358656134286626, 8.535618437416582],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.220274797780601, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_96ee6c6afdf694ba5a899f87135f41b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8163e33b6b039c8fdd3c6c27699367b5 = $(`<div id="html_8163e33b6b039c8fdd3c6c27699367b5" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 5002</b><br>Ø pro Tag: 1,816<br>Messtage: 728<br>Regeneffekt: -58.2 %</div>`)[0];
+                popup_96ee6c6afdf694ba5a899f87135f41b9.setContent(html_8163e33b6b039c8fdd3c6c27699367b5);
+            
+        
+
+        circle_marker_d2e5a1e70f348e3f3f3f33da9b92a7e7.bindPopup(popup_96ee6c6afdf694ba5a899f87135f41b9)
+        ;
+
+        
+    
+    
+            var circle_marker_7ffb7d0c81acb77d217f3aea9f12c473 = L.circleMarker(
+                [47.383797428136575, 8.515554577860643],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b894", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.001071991611949, "stroke": true, "weight": 1}
+            ).addTo(feature_group_a770a590b6ac0230a962e02b2ba2962d);
+        
+    
+        var popup_ea23835500a41d7b7042c9fcb15d809b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e8007976f3730ce63ec02348a8530c8 = $(`<div id="html_7e8007976f3730ce63ec02348a8530c8" style="width: 100.0%; height: 100.0%;"><b>Velo, Zählstelle 732</b><br>Ø pro Tag: 1,222<br>Messtage: 728<br>Regeneffekt: -28.8 %</div>`)[0];
+                popup_ea23835500a41d7b7042c9fcb15d809b.setContent(html_7e8007976f3730ce63ec02348a8530c8);
+            
+        
+
+        circle_marker_7ffb7d0c81acb77d217f3aea9f12c473.bindPopup(popup_ea23835500a41d7b7042c9fcb15d809b)
+        ;
+
+        
+    
+    
+            feature_group_a770a590b6ac0230a962e02b2ba2962d.addTo(map_d4141b54b0e1f40eb89a38f244f20d7b);
+        
+    
+            var layer_control_635eda7812184456c67427e59530fa7e_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_bfd44dc7a03ba7e3d5bef76b66381e40,
+                },
+                overlays :  {
+                    "Auto" : feature_group_7aad6b7e83b9132c848461e7635c1e29,
+                    "Fuss" : feature_group_47e9e6dcc42756b5afedddddbccdd9b0,
+                    "Velo" : feature_group_a770a590b6ac0230a962e02b2ba2962d,
+                },
+            };
+            let layer_control_635eda7812184456c67427e59530fa7e = L.control.layers(
+                layer_control_635eda7812184456c67427e59530fa7e_layers.base_layers,
+                layer_control_635eda7812184456c67427e59530fa7e_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_d4141b54b0e1f40eb89a38f244f20d7b);
+
+        
+</script>
+</html>

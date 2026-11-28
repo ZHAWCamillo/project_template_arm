@@ -1,0 +1,1 @@
+/home/vscode/.local/lib/python3.11/site-packages/pgserver/pginstall/bin/postgres "-D" "/workspaces/project_template_arm/pgdata" "-h" "" "-k" "/workspaces/project_template_arm/pgdata"

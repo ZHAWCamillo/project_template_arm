@@ -1,0 +1,6 @@
+2026-11-28 14:08:50.132 UTC [38231] LOG:  starting PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+2026-11-28 14:08:50.146 UTC [38231] LOG:  listening on Unix socket "/workspaces/project_template_arm/pgdata/.s.PGSQL.5432"
+2026-11-28 14:08:50.163 UTC [38234] LOG:  database system was shut down at 2026-11-28 14:08:48 UTC
+2026-11-28 14:08:50.170 UTC [38231] LOG:  database system is ready to accept connections
+2026-11-28 14:13:50.262 UTC [38232] LOG:  checkpoint starting: time
+2026-11-28 14:16:15.485 UTC [38232] LOG:  checkpoint complete: wrote 1442 buffers (8.8%); 1 WAL file(s) added, 0 removed, 0 recycled; write=144.930 s, sync=0.031 s, total=145.223 s; sync files=329, longest=0.019 s, average=0.001 s; distance=11370 kB, estimate=11370 kB; lsn=0/1F9B1D8, redo lsn=0/1F9B1A0
