@@ -1,4 +1,4 @@
-y # Wetter und Verkehr in Zürich
+# Wetter und Verkehr in Zürich
 
 Gruppenprojekt im Modul Applied Research Methods (MSc REFM, ZHAW), quantitativer Teil.
 
@@ -11,6 +11,11 @@ drei Verkehrsarten unterschiedlich darauf?
 - **H3:** Am Wochenende ist der Verkehr wetterempfindlicher als unter der Woche.
 
 **Zeitraum:** 01.01.2023 bis 31.12.2025. Auswertungen und Grafiken zeigen jeweils das ganze Jahr, nicht einen einzelnen Monat.
+
+**Daten für die Gruppe:** Die gemeinsamen Dateien liegen in `data/share/` und kommen mit dem Klon von GitHub.
+`python scripts/lade_sqlite.py` baut daraus `db/verkehr_wetter.db`. Das Schema steht in `db/schema.sql`.
+SQLite ist die gemeinsame Datenbank. PostgreSQL später nur durch Austausch von `DATABASE_URL`, die Tabellen bleiben dieselben.
+Die MIV-Jahresdateien der Stadt sind rund 450 MB und passen nicht in GitHub. Im Repository liegen darum acht Zählstellen, nicht die vollen MIV-Dateien.
 
 **Datenquellen:** Open Data Zürich (CKAN-API: Fuss-/Velozählungen, MIV-Zählungen), Open-Meteo Historical Weather API,
 Python-Package `holidays` (Feiertage ZH).

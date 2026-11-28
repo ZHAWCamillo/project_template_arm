@@ -8,11 +8,11 @@
 .venv/
 venv/
 
-# Rohdaten (gross, per API reproduzierbar)
+# Rohdaten (gross, per API reproduzierbar). data/share gehört ins Repository.
 data/raw/*
 !data/raw/.gitkeep
 
-# Datenbank-Dateien
+# Datenbank-Dateien. Die Gruppe baut verkehr_wetter.db lokal aus data/share.
 *.db
 *.sqlite
 
