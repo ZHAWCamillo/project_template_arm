@@ -1,2 +1,25 @@
 # Ignore all .docx - files
 *.docx
+
+# Geheimnisse / lokale Konfiguration
+.env
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+
+# Rohdaten (gross, per API reproduzierbar)
+data/raw/*
+!data/raw/.gitkeep
+
+# Datenbank-Dateien
+*.db
+*.sqlite
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Abgabe-ZIP
+materials_group_*.zip

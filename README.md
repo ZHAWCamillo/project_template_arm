@@ -1,42 +1,94 @@
-# Project Template Applied Research Methods
+y # Wetter und Verkehr in Zürich
 
-## Usage:
+Gruppenprojekt im Modul Applied Research Methods (MSc REFM, ZHAW), quantitativer Teil.
 
-1. **Fork the Repository**  
-   - One student (repository owner) must fork this project template repository into their GitHub account.
-   - The repository owner must then rename the repository according to the project name.
+**Forschungsfrage:** Wie stark beeinflusst das Wetter den Fuss-, Velo- und Autoverkehr in Zürich – und reagieren die
+drei Verkehrsarten unterschiedlich darauf?
 
-2. **Invite Team Members**  
-   The repository owner must invite all other team members as collaborators to the forked repository.  
-   - Go to the fork, then to the upper menu > **Settings** > **Access** > **Collaborators**.  
-   - Add your team members' GitHub usernames or email addresses one by one.
-   - All invited team members must accept the invitation to collaborate.
+**Hypothesen**
+- **H1:** Niederschlag senkt den Veloverkehr am stärksten, den Fussverkehr schwächer, den MIV kaum.
+- **H2:** Höhere Temperaturen erhöhen Velo- und Fussverkehr.
+- **H3:** Am Wochenende ist der Verkehr wetterempfindlicher als unter der Woche.
 
-3. **Access the Fork via GitHub Codespaces**
-   - Ensure each invited team member is logged into their own GitHub account.
-   - Navigate to the project repository (no need for a fork) by including the repository URL in the address bar of the browser 
-     (e.g. https://github.com/repository-owner/project-name)
-   - If you see the repository in the browser, click the green **Code** button and go to the Codespaces tab.
-   - First click on the **+** sign then on **Create a codespace on master** to launch a new GitHub Codespaces environment.
+**Zeitraum:** 01.01.2023 bis 31.12.2024
 
-4. **Check Permissions**
-   - Verify that you have the necessary access (e.g., write or collaborator access) to interact directly with the repository.
-   - You can do this by changing some code in your Jupyter Notebook and try to commit and sync the changes.
-   - If unsure, check the repository's settings or contact the repository owner.
+**Datenquellen:** Open Data Zürich (CKAN-API: Fuss-/Velozählungen, MIV-Zählungen), Open-Meteo Historical Weather API,
+Python-Package `holidays` (Feiertage ZH).
 
-5. **Collaborate Within Codespaces**
-   - Commit and synchronize changes to your code and data with Visual Studio Code as often as possible.
-   - If you have conflicts when merging, solve them with the integrated merge editor in Visual Studio Code.
-   - The following video explains how this works: https://www.youtube.com/watch?v=KuB6hYoLozw
-   - Use the terminal to install additional Python libraries if neccessary (don't forget to extent the requirements.txt file).
+## Reihenfolge der Notebooks
 
-6. **Directory Structure**
+Die Notebooks bauen aufeinander auf und werden in dieser Reihenfolge von oben nach unten ausgeführt
+(Restart & Run All):
+
+| Nr. | Notebook | Inhalt | Prozessmodell (SW07) |
+|---|---|---|---|
+| 1 | [notebooks/01_datenbeschaffung.ipynb](notebooks/01_datenbeschaffung.ipynb) | Web-APIs (CKAN, Open-Meteo), Download nach `data/raw/` | 1–3 |
+| 2 | [notebooks/02_aufbereitung_und_datenbank.ipynb](notebooks/02_aufbereitung_und_datenbank.ipynb) | Bereinigung, neue Variablen, Datenbank, SQL-Queries | 4 |
+| 3 | [notebooks/03_eda_und_karte.ipynb](notebooks/03_eda_und_karte.ipynb) | EDA nach vier Quadranten, Karten | 5 |
+| 4 | [notebooks/04_statistische_tests.ipynb](notebooks/04_statistische_tests.ipynb) | t-Tests, ANOVA, Chi-Quadrat, Korrelation | 6–7 |
+| 5 | [notebooks/05_modelle.ipynb](notebooks/05_modelle.ipynb) | Lineare Regression, Regression Tree, Random Forest | 6–8 |
+
+## Projektstruktur
+
 ```
-project-name/
-│
-├── Data/                       # Folder with your data files
-├── jupyter_notebook.ipynb      # Your Jupyter Notebook with markdown and code cells (change name if required)
-├── requirements.txt            # Python libraries
-├── README.md                   # Project instructions (this file)
-└── .gitignore                  # Files to be ignored by Git (extent if required)
+.
+├── CLAUDE.md                   # Verweis auf die verbindlichen Projektvorgaben
+├── README.md
+├── requirements.txt
+├── .env.example                # DATABASE_URL=sqlite:///db/verkehr_wetter.db
+├── .gitignore
+├── data/
+│   ├── raw/                    # Original-Downloads (nicht im Git)
+│   └── processed/              # bereinigte Daten (Parquet/CSV)
+├── db/                         # SQLite-Datei
+├── src/
+│   ├── api.py                  # CKAN- und Open-Meteo-Abfragen
+│   ├── db.py                   # Engine aus DATABASE_URL, Schema, Lesen/Schreiben
+│   └── features.py             # Zeit-, Feiertags- und Wettervariablen
+├── notebooks/                  # 01 bis 05 (siehe oben)
+├── figures/                    # Grafiken (PNG) und Karten (HTML)
+└── docs/
+    └── punkte_nachweis.md      # pro Kriterium: wo erfüllt
 ```
+
+## Setup
+
+### Variante A: GitHub Codespaces (Unterrichtsumgebung)
+Der Dev-Container (`.devcontainer/devcontainer.json`, Python 3.11) installiert beim Erstellen automatisch
+`requirements.txt`. Danach:
+
+```bash
+cp .env.example .env
+```
+
+### Variante B: lokal mit virtuellem Environment
+
+```bash
+python -m venv .venv
+# Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+# macOS / Linux:
+source .venv/bin/activate
+
+pip install -r requirements.txt
+cp .env.example .env        # Windows: copy .env.example .env
+```
+
+Empfohlen ist Python 3.11 oder 3.12 (wie im Dev-Container).
+
+### Kernel in VS Code wählen
+1. Notebook öffnen.
+2. Oben rechts auf **Select Kernel** klicken.
+3. **Python Environments** wählen und den Interpreter der Umgebung auswählen (Codespace: Standard-Python;
+   lokal: `.venv`).
+4. Prüfen: Die erste Code-Zelle läuft ohne `ModuleNotFoundError`.
+
+## Datenbank
+
+Die Verbindung kommt aus `DATABASE_URL` in `.env` (SQLAlchemy). Standard ist SQLite (`db/verkehr_wetter.db`).
+Für PostgreSQL wird nur diese Zeile geändert.
+
+## Rohdaten
+
+`data/raw/` ist nicht im Git. Die Rohdaten werden mit Notebook 01 per API neu geladen (bereits vorhandene Dateien
+werden nicht erneut heruntergeladen).
