@@ -10,7 +10,7 @@ drei Verkehrsarten unterschiedlich darauf?
 - **H2:** Höhere Temperaturen erhöhen Velo- und Fussverkehr.
 - **H3:** Am Wochenende ist der Verkehr wetterempfindlicher als unter der Woche.
 
-**Zeitraum:** 01.01.2023 bis 31.12.2024
+**Zeitraum:** 01.01.2023 bis 31.12.2025. Auswertungen und Grafiken zeigen jeweils das ganze Jahr, nicht einen einzelnen Monat.
 
 **Datenquellen:** Open Data Zürich (CKAN-API: Fuss-/Velozählungen, MIV-Zählungen), Open-Meteo Historical Weather API,
 Python-Package `holidays` (Feiertage ZH).
