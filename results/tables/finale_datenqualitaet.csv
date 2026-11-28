@@ -1,0 +1,4 @@
+Datensatz,Beobachtungen,Variablen,Messeinheiten,Fehlende_Werte,Doppelte_Schluessel,Negative_Verkehrswerte,Nicht_zugeordnete_Standorte,Zeitraum_von,Zeitraum_bis
+velo,147484,34,17,0,0,0,0,2025-01-01,2025-12-31 23:00:00
+fuss,17465,34,2,0,0,0,0,2025-01-01,2025-12-31 23:00:00
+miv,1598745,32,183,0,0,0,0,2025-01-01,2025-12-31 23:00:00
