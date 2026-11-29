@@ -45,8 +45,8 @@ Die Notebooks bauen aufeinander auf und werden in dieser Reihenfolge von oben na
 ├── data/
 │   ├── share/                  # Daten 2023–2025 aus Notebook 01 (im Git, Cache der Downloads)
 │   ├── raw/                    # lokale Zwischenablage (nicht im Git)
-│   └── processed/              # bereinigte Daten (Parquet/CSV)
-├── db/                         # schema.sql und SQLite-Datei (Datei nicht im Git)
+│   └── processed/              # Tageswerte und Zählstellen aus Notebook 02 (CSV)
+├── db/                         # schema.sql, schema_tageswerte.sql und SQLite-Datei (Datei nicht im Git)
 ├── scripts/
 │   └── lade_sqlite.py          # baut db/verkehr_wetter.db aus data/share
 ├── src/
@@ -95,6 +95,12 @@ Empfohlen ist Python 3.11 oder 3.12 (wie im Dev-Container).
 
 Die Verbindung kommt aus `DATABASE_URL` in `.env` (SQLAlchemy). Standard ist SQLite (`db/verkehr_wetter.db`).
 Für PostgreSQL wird nur diese Zeile geändert.
+
+- `scripts/lade_sqlite.py` füllt die Rohdaten-Tabellen aus `data/share/` (Schema `db/schema.sql`).
+- Notebook 02 legt danach die aufbereiteten Tabellen `day_info`, `station`, `fixed_set` und `daily_count` an
+  (Schema `db/schema_tageswerte.sql`). Nach einem Neuaufbau der Datenbank Notebook 02 erneut ausführen.
+- Analysedatensatz für die Notebooks 03–05: SQL-JOIN in Notebook 02, Abschnitt 17, oder
+  `data/processed/tageswerte_analyse.csv` (nur gültige Tage der Zählstellen im festen Set).
 
 ## Rohdaten
 
