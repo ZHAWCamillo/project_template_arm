@@ -1,0 +1,7 @@
+Hypothese,Untersuchung,Effektstaerke,p_Holm,Beurteilung
+H1,Temperatur und Velo,r = 0.3915,2.0514897324505294e-51,Unterstützt
+H2,Niederschlag und Velo,-33.08 %,7.404489408196695e-15,Unterstützt
+H3,Niederschlag und Fussgänger,-62.93 %,1.0417994587677786e-45,Unterstützt
+H4,Niederschlag und MIV,-4.75 %,0.03894482517001656,Unterstützt
+H5,Windgeschwindigkeit und Velo,r = 0.1330,0.0029897617183880084,Nicht unterstützt
+H6,Verkehrsartenspezifische Unterschiede,7 von 9 Tests signifikant,,Unterstützt
