@@ -1,0 +1,13 @@
+Niederschlagsklasse,Mittelwert,Median,Beobachtungen,Unterschiedliche_Stunden,Verkehrsart,Verkehrsindex,Relative_Differenz_Prozent
+Trocken,71.66,46.0,115639,6867,Velo,100.0,0.0
+Kurz,52.21,31.0,16769,997,Velo,72.86,-27.14
+Mittel,52.14,31.0,4327,257,Velo,72.76,-27.24
+Lang,39.65,23.0,10749,637,Velo,55.33,-44.67
+Trocken,78.96,45.0,6846,6846,Fussgänger,100.0,0.0
+Kurz,39.75,21.0,991,991,Fussgänger,50.35,-49.65
+Mittel,26.63,16.0,257,257,Fussgänger,33.73,-66.27
+Lang,14.02,7.0,637,637,Fussgänger,17.75,-82.25
+Trocken,319.76,224.0,1253997,6866,MIV,100.0,0.0
+Kurz,297.2,198.0,182033,997,MIV,92.95,-7.05
+Mittel,322.24,226.0,46770,257,MIV,100.77,0.77
+Lang,308.6,211.0,115945,637,MIV,96.51,-3.49

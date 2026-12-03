@@ -1,0 +1,4 @@
+Verkehrsart,Beobachtungen,Mittelwert,Median,Standardabweichung,Minimum,Q1,Q3,Maximum,Interquartilsabstand,Perzentil_95,Perzentil_99,Variationskoeffizient_Prozent,Schiefe,Nullbeobachtungen,Nullanteil_Prozent
+Velo,147484,66.54,41.0,78.03,0.0,10.0,93.0,1875.0,83.0,221.0,357.0,117.26,2.23,7625,5.17
+Fussgänger,8731,68.23,33.0,91.96,0.0,3.0,101.0,1044.0,98.0,240.0,422.4,134.79,2.57,1380,15.81
+MIV,1598745,316.46,220.0,349.23,0.0,82.0,420.0,4024.0,338.0,960.0,1639.0,110.36,2.81,3326,0.21

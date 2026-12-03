@@ -1,0 +1,5 @@
+FK_STANDORT,Zaehlrichtung,Gueltige_Messwerte,Fehlende_Messwerte,Nullbeobachtungen,Nullanteil_Prozent,Mittelwert,Maximum
+3015,FUSS_IN,34938,0,10716,30.67,9.31,166.0
+3015,FUSS_OUT,34938,0,11685,33.44,7.74,145.0
+3279,FUSS_IN,34944,0,34801,99.59,0.01,10.0
+3279,FUSS_OUT,34944,0,34938,99.98,0.0,4.0
