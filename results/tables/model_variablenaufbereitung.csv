@@ -1,0 +1,4 @@
+Verkehrsart,Training_Beobachtungen,Test_Beobachtungen,Anzahl_Modellvariablen,Temperaturmittelwert_Training,Fehlende_Werte_Training,Fehlende_Werte_Test
+Velo,6551,2207,40,13.528275962957311,0,0
+Fussgänger,6526,2205,40,13.538470477066095,0,0
+MIV,6550,2207,40,13.526423409669212,0,0

@@ -1,0 +1,4 @@
+Verkehrsart,Anzahl_Baeume,Maximale_Baumtiefe,Min_Beobachtungen_Endknoten,Max_Features,Random_State,Training_Sekunden
+Velo,200,15,5,1.0,42,6.713300485000218
+Fussgänger,200,15,5,1.0,42,6.4885716600001615
+MIV,200,15,5,1.0,42,7.111723265000364
