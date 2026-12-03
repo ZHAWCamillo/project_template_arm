@@ -1,0 +1,14 @@
+tabelle,schluesselname,schluesseltyp
+standorte_fuss,standorte_fuss_pkey,PRIMARY KEY
+standorte_miv,standorte_miv_pkey,PRIMARY KEY
+standorte_velo,standorte_velo_pkey,PRIMARY KEY
+verkehr_fuss,verkehr_fuss_stunde_fkey,FOREIGN KEY
+verkehr_fuss,verkehr_fuss_fk_standort_fkey,FOREIGN KEY
+verkehr_fuss,verkehr_fuss_pkey,PRIMARY KEY
+verkehr_miv,verkehr_miv_stunde_fkey,FOREIGN KEY
+verkehr_miv,verkehr_miv_msid_fkey,FOREIGN KEY
+verkehr_miv,verkehr_miv_pkey,PRIMARY KEY
+verkehr_velo,verkehr_velo_fk_standort_fkey,FOREIGN KEY
+verkehr_velo,verkehr_velo_stunde_fkey,FOREIGN KEY
+verkehr_velo,verkehr_velo_pkey,PRIMARY KEY
+wetter_stuendlich,wetter_stuendlich_pkey,PRIMARY KEY

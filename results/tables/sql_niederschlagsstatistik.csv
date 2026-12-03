@@ -1,0 +1,7 @@
+verkehrsart,wetterbedingung,beobachtungen,unterschiedliche_stunden,mittleres_verkehrsaufkommen,standardabweichung
+Fussgänger,Niederschlag,3771,1886,14.64,33.52
+Fussgänger,Trocken,13694,6848,39.49,80.2
+MIV,Niederschlag,344748,1891,304.43,344.08
+MIV,Trocken,1253997,6866,319.76,350.56
+Velo,Niederschlag,31845,1891,47.96,59.58
+Velo,Trocken,115639,6867,71.66,81.64
