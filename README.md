@@ -101,6 +101,13 @@ Für PostgreSQL wird nur diese Zeile geändert.
   (Schema `db/schema_tageswerte.sql`). Nach einem Neuaufbau der Datenbank Notebook 02 erneut ausführen.
 - Analysedatensatz für die Notebooks 03–05: SQL-JOIN in Notebook 02, Abschnitt 17, oder
   `data/processed/tageswerte_analyse.csv` (nur gültige Tage der Zählstellen im festen Set).
+- Notebook 03 schreibt zusätzlich `data/processed/tagesindex.csv` (Tagesindex je Verkehrsart mit Wetter, 1 Zeile pro
+  Tag) und `data/processed/zaehlstellen_geo.csv` (Name, Standorttyp, Stadtkreis, Wetterempfindlichkeit). Die Geodaten
+  (Standorte, Stadtkreise) holt es per WFS-API nach `data/share/geo_*.geojson`; ohne Internet nimmt es diese Dateien.
+- Notebook 04 liest den Analysedatensatz ebenfalls per SQL und speichert alle Testergebnisse in
+  `data/processed/testergebnisse.csv`.
+- Notebook 05 (Training 2023–2024, Test 2025) speichert `data/processed/modellvergleich.csv` (R², RMSE, MAE je Modell)
+  und `data/processed/wettereffekte_ols.csv` (Wettereffekte in %). Laufzeit rund 1.5 Minuten (Random-Forest-Tuning).
 
 ## Rohdaten
 
