@@ -1,7 +1,7 @@
 ,Temperatur,Niederschlagsdauer,Windgeschwindigkeit,Luftfeuchtigkeit,Globalstrahlung,Luftdruck
-Temperatur,1.0,-0.063,0.0079,-0.5991,0.4821,-0.0831
-Niederschlagsdauer,-0.063,1.0,0.1189,0.3262,-0.1606,-0.2558
-Windgeschwindigkeit,0.0079,0.1189,1.0,-0.2069,0.244,-0.1739
-Luftfeuchtigkeit,-0.5991,0.3262,-0.2069,1.0,-0.5527,-0.0184
-Globalstrahlung,0.4821,-0.1606,0.244,-0.5527,1.0,0.0536
-Luftdruck,-0.0831,-0.2558,-0.1739,-0.0184,0.0536,1.0
+Temperatur,1.0,-0.0917,-0.0143,-0.5701,0.4724,-0.157
+Niederschlagsdauer,-0.0917,1.0,0.1372,0.3209,-0.1656,-0.1954
+Windgeschwindigkeit,-0.0143,0.1372,1.0,-0.233,0.2138,-0.2421
+Luftfeuchtigkeit,-0.5701,0.3209,-0.233,1.0,-0.545,0.1158
+Globalstrahlung,0.4724,-0.1656,0.2138,-0.545,1.0,-0.0075
+Luftdruck,-0.157,-0.1954,-0.2421,0.1158,-0.0075,1.0

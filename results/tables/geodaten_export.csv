@@ -1,4 +1,4 @@
 Datensatz,Messeinheiten,Variablen_inkl_Geometrie,CRS,GeoJSON_Datei,CSV_Datei,GeoJSON_KiB,CSV_KiB
-velo,17,15,EPSG:4326,standorte_velo_2025.geojson,standorte_velo_2025.csv,9.05,2.64
-fuss,2,15,EPSG:4326,standorte_fuss_2025.geojson,standorte_fuss_2025.csv,1.2,0.45
-miv,183,14,EPSG:4326,standorte_miv_2025.geojson,standorte_miv_2025.csv,95.33,31.89
+velo,18,15,EPSG:4326,standorte_velo_2024_2025.geojson,standorte_velo_2024_2025.csv,9.56,2.79
+fuss,2,15,EPSG:4326,standorte_fuss_2024_2025.geojson,standorte_fuss_2024_2025.csv,1.2,0.45
+miv,171,14,EPSG:4326,standorte_miv_2024_2025.geojson,standorte_miv_2024_2025.csv,89.1,29.96

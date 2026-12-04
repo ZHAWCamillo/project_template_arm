@@ -1,0 +1,7 @@
+Verkehrsart,Jahr,Beobachtungen,Messstellen,Mittelwert,Median,Standardabweichung,Mittlere_Temperatur_C,Anteil_Niederschlagsstunden_Prozent
+Velo,2024,157545,18,62.69,39.0,75.37,12.21,25.3
+Velo,2025,154200,18,64.24,40.0,75.64,11.68,21.6
+Fussgänger,2024,6211,1,65.53,30.0,95.0,11.45,26.5
+Fussgänger,2025,8731,1,68.23,33.0,91.96,11.78,21.59
+MIV,2024,1474202,171,300.16,215.0,306.07,12.25,25.28
+MIV,2025,1488751,171,300.27,214.0,307.8,11.77,21.56

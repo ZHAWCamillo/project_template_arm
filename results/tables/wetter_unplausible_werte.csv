@@ -1,0 +1,16 @@
+Datum,Standort,Parameter,Wert,Untergrenze,Obergrenze
+2024-10-21T03:00+0100,Zch_Stampfenbachstrasse,Hr,101.37,0,100
+2024-10-21T04:00+0100,Zch_Stampfenbachstrasse,Hr,100.88,0,100
+2024-10-28T04:00+0100,Zch_Stampfenbachstrasse,Hr,100.64,0,100
+2024-10-29T03:00+0100,Zch_Stampfenbachstrasse,Hr,100.97,0,100
+2024-10-29T04:00+0100,Zch_Stampfenbachstrasse,Hr,100.9,0,100
+2024-10-29T05:00+0100,Zch_Stampfenbachstrasse,Hr,100.01,0,100
+2024-10-29T06:00+0100,Zch_Stampfenbachstrasse,Hr,101.02,0,100
+2024-10-30T03:00+0100,Zch_Stampfenbachstrasse,Hr,100.5,0,100
+2024-11-06T00:00+0100,Zch_Stampfenbachstrasse,Hr,101.04,0,100
+2024-11-06T02:00+0100,Zch_Stampfenbachstrasse,Hr,100.61,0,100
+2024-12-31T22:00+0100,Zch_Stampfenbachstrasse,Hr,100.83,0,100
+2024-06-01T00:00+0100,Zch_Rosengartenstrasse,RainDur,91.33,0,60
+2024-06-01T01:00+0100,Zch_Rosengartenstrasse,RainDur,137.8,0,60
+2024-06-01T02:00+0100,Zch_Rosengartenstrasse,RainDur,103.65,0,60
+2024-06-02T03:00+0100,Zch_Rosengartenstrasse,RainDur,62.6,0,60

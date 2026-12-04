@@ -1,4 +1,7 @@
-Datensatz,Beobachtungen,Variablen
-Velo und Fussgänger,828507,8
-Motorisierter Individualverkehr,1844020,21
-Wetter,219000,7
+Datensatz,Jahr,Beobachtungen,Variablen
+Velo und Fussgänger,2024,918210,8
+Velo und Fussgänger,2025,828507,8
+Motorisierter Individualverkehr,2024,1794699,21
+Motorisierter Individualverkehr,2025,1844020,21
+Wetter,2024,219600,7
+Wetter,2025,219000,7

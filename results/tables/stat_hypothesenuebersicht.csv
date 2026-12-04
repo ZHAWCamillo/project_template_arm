@@ -1,7 +1,7 @@
 Hypothese,Untersuchung,Effektstaerke,p_Holm,Beurteilung
-H1,Temperatur und Velo,r = 0.3915,2.0514897324505294e-51,Unterstützt
-H2,Niederschlag und Velo,-33.08 %,7.404489408196695e-15,Unterstützt
-H3,Niederschlag und Fussgänger,-62.93 %,1.0417994587677786e-45,Unterstützt
-H4,Niederschlag und MIV,-4.75 %,0.03894482517001656,Unterstützt
-H5,Windgeschwindigkeit und Velo,r = 0.1330,0.0029897617183880084,Nicht unterstützt
-H6,Verkehrsartenspezifische Unterschiede,7 von 9 Tests signifikant,,Unterstützt
+H1,Temperatur und Velo,r = 0.3831,1.9316636795004215e-93,Unterstützt
+H2,Niederschlag und Velo,-31.23 %,1.592544620163763e-24,Unterstützt
+H3,Niederschlag und Fussgänger,-60.94 %,9.198465597703034e-74,Unterstützt
+H4,Niederschlag und MIV,-3.29 %,0.05346479936828915,Nicht unterstützt
+H5,Windgeschwindigkeit und Velo,r = 0.1048,2.132277665022152e-05,Nicht unterstützt
+H6,Verkehrsartenspezifische Unterschiede,9 von 9 Tests signifikant,,Unterstützt
