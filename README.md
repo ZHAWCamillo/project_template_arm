@@ -61,13 +61,15 @@ Die Notebooks bauen aufeinander auf und werden in dieser Reihenfolge von oben na
 
 ## Setup
 
-### Variante A: GitHub Codespaces (Unterrichtsumgebung)
-Der Dev-Container (`.devcontainer/devcontainer.json`, Python 3.11) installiert beim Erstellen automatisch
-`requirements.txt`. Danach:
+### Variante A: GitHub Codespaces (VS Code im Browser)
+Der Dev-Container (`.devcontainer/devcontainer.json`, **Python 3.14** wie lokal) führt beim Erstellen
+`scripts/setup_codespace.sh` aus: Pakete aus `requirements.txt` installieren, `.env` anlegen und die Datenbank aufbauen
+(Notebook 02 läuft einmal im Hintergrund). Das dauert beim ersten Start einige Minuten.
 
-```bash
-cp .env.example .env
-```
+- Neuer Codespace: auf GitHub den richtigen Branch wählen, dann **Code → Codespaces → Create codespace**.
+- Bestehender Codespace mit altem Python (z. B. 3.11 oder 3.13): Befehlspalette (`F1`) →
+  **Codespaces: Full Rebuild Container**, oder den Codespace löschen und neu erstellen.
+- Kernel: **Python 3.14** (`/usr/local/bin/python`) wählen.
 
 ### Variante B: lokal mit virtuellem Environment
 
@@ -82,13 +84,14 @@ pip install -r requirements.txt
 cp .env.example .env        # Windows: copy .env.example .env
 ```
 
-Empfohlen ist Python 3.11 oder 3.12 (wie im Dev-Container).
+Empfohlen ist Python 3.14 (wie im Dev-Container). Mindestens Python 3.12, weil `pyproj==3.8.0` ältere Versionen
+nicht unterstützt.
 
 ### Kernel in VS Code wählen
 1. Notebook öffnen.
 2. Oben rechts auf **Select Kernel** klicken.
-3. **Python Environments** wählen und den Interpreter der Umgebung auswählen (Codespace: Standard-Python;
-   lokal: `.venv`).
+3. **Python Environments** wählen und den Interpreter der Umgebung auswählen (Codespace: Python 3.14 unter
+   `/usr/local/bin/python`; lokal: `.venv`).
 4. Prüfen: Die erste Code-Zelle läuft ohne `ModuleNotFoundError`.
 
 ## Datenbank
