@@ -18,3 +18,6 @@ venv/
 
 # Zugangsdaten und Umgebungsvariablen
 .env
+
+# Lokale Datenbankdatei (328 MB, zu gross fuer GitHub)
+/db/
