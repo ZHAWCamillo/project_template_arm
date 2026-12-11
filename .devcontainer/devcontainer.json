@@ -25,5 +25,7 @@
 		}
 	},
 
-	"postCreateCommand": "pip install -r requirements.txt"
+	"postCreateCommand": "pip install -r requirements.txt && sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y postgresql && sudo service postgresql start && sudo runuser -u postgres -- createuser --superuser vscode && createdb arm_verkehr_zuerich",
+
+	"postStartCommand": "sudo service postgresql start"
 }
